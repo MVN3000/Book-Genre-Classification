@@ -1,0 +1,902 @@
+Book,Author,URL,True_Genre,Prediction_1,Prediction_2,Prediction_3
+The Book Thief,Markus Zusak,https://www.goodreads.com/book/show/19063.The_Book_Thief,Historical Fiction,Science,Writing,History
+The Giving Tree,Shel Silverstein,https://www.goodreads.com/book/show/370493.The_Giving_Tree,Childrens,Fantasy,Other,Fiction
+"Night  (The Night Trilogy, #1)",Elie Wiesel,https://www.goodreads.com/book/show/1617.Night,Nonfiction,Fiction,Horror,Fantasy
+The Adventures of Huckleberry Finn,Mark Twain,https://www.goodreads.com/book/show/2956.The_Adventures_of_Huckleberry_Finn,Classics,Other,Fantasy,Science
+One Hundred Years of Solitude,Gabriel García Márquez,https://www.goodreads.com/book/show/320.One_Hundred_Years_of_Solitude,Fiction,Fantasy,Psychology,Fiction
+A Tale of Two Cities,Charles Dickens,https://www.goodreads.com/book/show/1953.A_Tale_of_Two_Cities,Classics,Other,Fiction,Fantasy
+"Oh, the Places You'll Go!",Dr. Seuss,https://www.goodreads.com/book/show/191139.Oh_the_Places_You_ll_Go_,Childrens,Other,Horror,Art
+The Metamorphosis,Franz Kafka,https://www.goodreads.com/book/show/485894.The_Metamorphosis,Classics,Psychology,Fantasy,Fiction
+All Quiet on the Western Front,Erich Maria Remarque,https://www.goodreads.com/book/show/355697.All_Quiet_on_the_Western_Front,Classics,Fantasy,Fiction,Other
+The Book of Mormon: Another Testament of Jesus Christ,Joseph Smith Jr.,https://www.goodreads.com/book/show/323355.The_Book_of_Mormon,Religion,Fantasy,History,Fiction
+The Perks of Being a Wallflower,Stephen Chbosky,https://www.goodreads.com/book/show/22628.The_Perks_of_Being_a_Wallflower,Young Adult,Fantasy,Psychology,Fiction
+East of Eden,John Steinbeck,https://www.goodreads.com/book/show/4406.East_of_Eden,Classics,Mystery,Fiction,Fantasy
+"Dune (Dune, #1)",Frank Herbert,https://www.goodreads.com/book/show/44767458-dune,Science Fiction,Science,Fiction,Psychology
+Love You Forever,Robert Munsch,https://www.goodreads.com/book/show/310259.Love_You_Forever,Picture Books,Science,Horror,Romance
+The Name of the Rose,Umberto Eco,https://www.goodreads.com/book/show/119073.The_Name_of_the_Rose,Fiction,Fiction,Fantasy,Other
+The Secret Life of Bees,Sue Monk Kidd,https://www.goodreads.com/book/show/37435.The_Secret_Life_of_Bees,Fiction,Fantasy,Fiction,Other
+"The Shadow of the Wind (The Cemetery of Forgotten Books, #1)",Carlos Ruiz Zafón,https://www.goodreads.com/book/show/1232.The_Shadow_of_the_Wind,Fiction,Dark,Psychology,Fantasy
+The Screwtape Letters,C.S. Lewis,https://www.goodreads.com/book/show/8130077-the-screwtape-letters,Fiction,Psychology,Science,Other
+Sophie's World,Jostein Gaarder,https://www.goodreads.com/book/show/10959.Sophie_s_World,Philosophy,Fantasy,Philosophy,Fiction
+Stranger in a Strange Land,Robert A. Heinlein,https://www.goodreads.com/book/show/350.Stranger_in_a_Strange_Land,Science Fiction,Psychology,Health,Art
+"The Lightning Thief (Percy Jackson and the Olympians, #1)",Rick Riordan,https://www.goodreads.com/book/show/28187.The_Lightning_Thief,Fantasy,Fantasy,Other,Mystery
+Middlesex,Jeffrey Eugenides,https://www.goodreads.com/book/show/2187.Middlesex,Fiction,Fiction,Other,Psychology
+Peter Pan,J.M. Barrie,https://www.goodreads.com/book/show/34268.Peter_Pan,Classics,Fantasy,Fiction,Mystery
+"The Hound of the Baskervilles (Sherlock Holmes, #5)",Arthur Conan Doyle,https://www.goodreads.com/book/show/8921.The_Hound_of_the_Baskervilles,Classics,Fantasy,Fiction,Science
+Blindness,José Saramago,https://www.goodreads.com/book/show/40495148-blindness,Fiction,Fantasy,Other,Philosophy
+Tao Te Ching,Lao Tzu,https://www.goodreads.com/book/show/67896.Tao_Te_Ching,Philosophy,Fantasy,Fiction,Science
+The Tao of Pooh,Benjamin Hoff,https://www.goodreads.com/book/show/48757.The_Tao_of_Pooh,Philosophy,Fantasy,Psychology,Fiction
+The Phantom of the Opera,Gaston Leroux,https://www.goodreads.com/book/show/480204.The_Phantom_of_the_Opera,Classics,Fantasy,Fiction,Horror
+The Green Mile,Stephen King,https://www.goodreads.com/book/show/11566.The_Green_Mile,Horror,Other,Health,Horror
+"Little House in the Big Woods (Little House, #1)",Laura Ingalls Wilder,https://www.goodreads.com/book/show/8337.Little_House_in_the_Big_Woods,Classics,Contemporary,Art,Science
+"The Girl Who Played with Fire (Millennium, #2)",Stieg Larsson,https://www.goodreads.com/book/show/5060378-the-girl-who-played-with-fire,Fiction,Other,Fiction,Music
+It,Stephen King,https://www.goodreads.com/book/show/830502.It,Horror,Psychology,Fantasy,Drama
+The Martian Chronicles,Ray Bradbury,https://www.goodreads.com/book/show/76778.The_Martian_Chronicles,Science Fiction,Science,Fiction,Science Fiction
+Inferno,Dante Alighieri,https://www.goodreads.com/book/show/15645.Inferno,Classics,Other,Fiction,Art
+"Something Wicked This Way Comes (Green Town, #2)",Ray Bradbury,https://www.goodreads.com/book/show/248596.Something_Wicked_This_Way_Comes,Horror,Horror,Contemporary,Fantasy
+"Wonder (Wonder, #1)",R.J. Palacio,https://www.goodreads.com/book/show/11387515-wonder,Young Adult,Fantasy,Science,Fiction
+Girl with a Pearl Earring,Tracy Chevalier,https://www.goodreads.com/book/show/2865.Girl_with_a_Pearl_Earring,Historical Fiction,Other,Fiction,Art
+American Psycho,Bret Easton Ellis,https://www.goodreads.com/book/show/28676.American_Psycho,Fiction,Fiction,Other,Psychology
+From the Mixed-Up Files of Mrs. Basil E. Frankweiler,E.L. Konigsburg,https://www.goodreads.com/book/show/3980.From_the_Mixed_Up_Files_of_Mrs_Basil_E_Frankweiler,Fiction,Other,Inspirational,Drama
+The Diving Bell and the Butterfly,Jean-Dominique Bauby,https://www.goodreads.com/book/show/193755.The_Diving_Bell_and_the_Butterfly,Nonfiction,Other,Psychology,Fiction
+"Howl’s Moving Castle (Howl’s Moving Castle, #1)",Diana Wynne Jones,https://www.goodreads.com/book/show/6294.Howl_s_Moving_Castle,Fantasy,Fiction,Fantasy,Other
+King Lear,William Shakespeare,https://www.goodreads.com/book/show/12938.King_Lear,Classics,Psychology,Other,Contemporary
+Veronika Decides to Die,Paulo Coelho,https://www.goodreads.com/book/show/1431.Veronika_Decides_to_Die,Fiction,LGBT,Science Fiction,Fantasy
+A Portrait of the Artist as a Young Man,James Joyce,https://www.goodreads.com/book/show/7588.A_Portrait_of_the_Artist_as_a_Young_Man,Classics,Other,Horror,Science
+The Martian,Andy Weir,https://www.goodreads.com/book/show/18007564-the-martian,Science Fiction,Other,Psychology,Fiction
+The Prince of Tides,Pat Conroy,https://www.goodreads.com/book/show/16735.The_Prince_of_Tides,Fiction,Drama,Fantasy,Fiction
+Infidel,Ayaan Hirsi Ali,https://www.goodreads.com/book/show/81227.Infidel,Nonfiction,Other,Fiction,Fantasy
+The Witch of Blackbird Pond,Elizabeth George Speare,https://www.goodreads.com/book/show/703292.The_Witch_of_Blackbird_Pond,Historical Fiction,Fiction,Other,Fantasy
+"The Killer Angels (The Civil War Trilogy, #2)",Michael Shaara,https://www.goodreads.com/book/show/682804.The_Killer_Angels,Historical Fiction,Fantasy,Psychology,Business
+Guess How Much I Love You,Sam McBratney,https://www.goodreads.com/book/show/301736.Guess_How_Much_I_Love_You,Picture Books,Science,Business,Other
+2001: A Space Odyssey,Arthur C. Clarke,https://www.goodreads.com/book/show/70535.2001,Science Fiction,Fantasy,Fiction,Science
+"The Adventures of Sherlock Holmes (Sherlock Holmes, #3)",Arthur Conan Doyle,https://www.goodreads.com/book/show/3590.The_Adventures_of_Sherlock_Holmes,Classics,Fantasy,Fiction,Science
+Requiem for a Dream,Hubert Selby Jr.,https://www.goodreads.com/book/show/46945.Requiem_for_a_Dream,Fiction,Psychology,Science,Fiction
+The Girl on the Train,Paula Hawkins,https://www.goodreads.com/book/show/22557272-the-girl-on-the-train,Fiction,Psychology,Other,Science
+The Scarlet Pimpernel,Emmuska Orczy,https://www.goodreads.com/book/show/136116.The_Scarlet_Pimpernel,Classics,Fiction,Psychology,Fantasy
+A Streetcar Named Desire,Tennessee Williams,https://www.goodreads.com/book/show/12220.A_Streetcar_Named_Desire,Plays,Other,Contemporary,Fiction
+"Ready Player One (Ready Player One, #1)",Ernest Cline,https://www.goodreads.com/book/show/9969571-ready-player-one,Science Fiction,Psychology,Fantasy,Other
+Exodus,Leon Uris,https://www.goodreads.com/book/show/42697.Exodus,Historical Fiction,Other,Fantasy,Drama
+Death Be Not Proud,John Gunther,https://www.goodreads.com/book/show/486298.Death_Be_Not_Proud,Nonfiction,Fiction,Other,Drama
+"Maus I: A Survivor's Tale: My Father Bleeds History (Maus, #1)",Art Spiegelman,https://www.goodreads.com/book/show/15196.Maus_I,Graphic Novels,Psychology,Fantasy,Horror
+"Brisingr (The Inheritance Cycle, #3)",Christopher Paolini,https://www.goodreads.com/book/show/2248573.Brisingr,Fantasy,Fiction,Drama,Other
+Complete Works of Arthur Conan Doyle,Arthur Conan Doyle,https://www.goodreads.com/book/show/4947464-complete-works-of-arthur-conan-doyle,Classics,Other,Fantasy,Science
+"Uglies (Uglies, #1)",Scott Westerfeld,https://www.goodreads.com/book/show/24770.Uglies,Young Adult,Fantasy,Contemporary,Other
+Ficciones,Jorge Luis Borges,https://www.goodreads.com/book/show/426504.Ficciones,Fiction,Fiction,Science,Art
+"The Selection (The Selection, #1)",Kiera Cass,https://www.goodreads.com/book/show/10507293-the-selection,Young Adult,Other,Fiction,Science
+The Demon-Haunted World: Science as a Candle in the Dark,Carl Sagan,https://www.goodreads.com/book/show/17349.The_Demon_Haunted_World,Science,Horror,Fiction,Fantasy
+And the Mountains Echoed,Khaled Hosseini,https://www.goodreads.com/book/show/16115612-and-the-mountains-echoed,Fiction,Fantasy,Horror,History
+Eleanor & Park,Rainbow Rowell,https://www.goodreads.com/book/show/15745753-eleanor-park,Young Adult,Fiction,Science,Fantasy
+Zorba the Greek,Nikos Kazantzakis,https://www.goodreads.com/book/show/53639.Zorba_the_Greek,Fiction,Fantasy,Science,Other
+"The Hunt for Red October (Jack Ryan, #3)",Tom Clancy,https://www.goodreads.com/book/show/19691.The_Hunt_for_Red_October,Fiction,Thriller,Fiction,Fantasy
+The Man Who Mistook His Wife for a Hat and Other Clinical Tales,Oliver Sacks,https://www.goodreads.com/book/show/63697.The_Man_Who_Mistook_His_Wife_for_a_Hat_and_Other_Clinical_Tales,Nonfiction,Other,Psychology,Fiction
+"The Alienist (Dr. Laszlo Kreizler, #1)",Caleb Carr,https://www.goodreads.com/book/show/40024.The_Alienist,Historical Fiction,Science Fiction,Psychology,Fiction
+Exotic Neurotic,Kenneth Jarrett Singleton,https://www.goodreads.com/book/show/29395568-exotic-neurotic,Poetry,Psychology,Science,Fantasy
+Slow Brewing Tea (Slow Brewing Tea Series),Randy Loubier,https://www.goodreads.com/book/show/55014950-slow-brewing-tea,Christian,Fantasy,Other,Fiction
+Angelica And Francesca,Kenneth Jarrett Singleton,https://www.goodreads.com/book/show/4303567-angelica-and-francesca,Fiction,Psychology,Fantasy,Drama
+Light in August,William Faulkner,https://www.goodreads.com/book/show/10979.Light_in_August,Fiction,Fantasy,Dark,Drama
+Heaven is for Real: A Little Boy's Astounding Story of His Trip to Heaven and Back,Todd Burpo,https://www.goodreads.com/book/show/7933292-heaven-is-for-real,Nonfiction,Fantasy,Psychology,Fiction
+"The Sparrow (The Sparrow, #1)",Mary Doria Russell,https://www.goodreads.com/book/show/334176.The_Sparrow,Science Fiction,Fiction,Science,Other
+Down and Rising,Rohith S. Katbamna,https://www.goodreads.com/book/show/42794237-down-and-rising,Other,Other,Fantasy,Fiction
+Henry V,William Shakespeare,https://www.goodreads.com/book/show/37526.Henry_V,Classics,Horror,Other,Fantasy
+Ubik,Philip K. Dick,https://www.goodreads.com/book/show/22590.Ubik,Science Fiction,Fiction,Other,Psychology
+"Cinder (The Lunar Chronicles, #1)",Marissa Meyer,https://www.goodreads.com/book/show/36381037-cinder,Fantasy,Science Fiction,Psychology,Fantasy
+Because of Winn-Dixie,Kate DiCamillo,https://www.goodreads.com/book/show/357664.Because_of_Winn_Dixie,Fiction,Horror,Fantasy,Romance
+Pilgrim at Tinker Creek,Annie Dillard,https://www.goodreads.com/book/show/12527.Pilgrim_at_Tinker_Creek,Nonfiction,Fantasy,Dark,Science
+"Matched (Matched, #1)",Ally Condie,https://www.goodreads.com/book/show/7735333-matched,Young Adult,Fiction,Psychology,Other
+"Kane & Abel (Kane & Abel, #1)",Jeffrey Archer,https://www.goodreads.com/book/show/78983.Kane_Abel,Fiction,Fiction,Fantasy,Science
+"Crossroads and the Dominion of Four (Crossroads, #2)",C. Toni Graham,https://www.goodreads.com/book/show/36954958-crossroads-and-the-dominion-of-four,Fantasy,Thriller,Fantasy,Other
+Long Day's Journey into Night,Eugene O'Neill,https://www.goodreads.com/book/show/12083.Long_Day_s_Journey_into_Night,Plays,Psychology,Fantasy,Other
+The Motorcycle Diaries: Notes on a Latin American Journey,Ernesto Che Guevara,https://www.goodreads.com/book/show/172732.The_Motorcycle_Diaries,Nonfiction,Fiction,Psychology,Poetry
+Think and Grow Rich,Napoleon Hill,https://www.goodreads.com/book/show/30186948-think-and-grow-rich,Business,Fantasy,Other,Business
+The White Tiger,Aravind Adiga,https://www.goodreads.com/book/show/1768603.The_White_Tiger,Fiction,Contemporary,Writing,Fantasy
+Lips of a Mastodon,Ted Bernal Guevara,https://www.goodreads.com/book/show/26004546-lips-of-a-mastodon,Fiction,Drama,Fantasy,Fiction
+We the Living,Ayn Rand,https://www.goodreads.com/book/show/668.We_the_Living,Fiction,Fiction,Drama,Fantasy
+Christy,Catherine Marshall,https://www.goodreads.com/book/show/35879889-christy,Historical Fiction,Fiction,Fantasy,Science
+"The Bronze Horseman (The Bronze Horseman, #1)",Paullina Simons,https://www.goodreads.com/book/show/83144.The_Bronze_Horseman,Historical Fiction,Business,Fiction,Other
+The Nanny Song,Misty Mount,https://www.goodreads.com/book/show/40111371-the-nanny-song,Fiction,Fantasy,Drama,Fiction
+Not Without My Daughter,Betty Mahmoody,https://www.goodreads.com/book/show/43255.Not_Without_My_Daughter,Nonfiction,Other,Fiction,Psychology
+The Gargoyle,Andrew  Davidson,https://www.goodreads.com/book/show/2595138-the-gargoyle,Fiction,LGBT,Fantasy,Romance
+"The Black Stallion (The Black Stallion, #1)",Walter Farley,https://www.goodreads.com/book/show/272895.The_Black_Stallion,Classics,Business,Other,History
+He's Just Not That Into You: The No-Excuses Truth to Understanding Guys,Greg Behrendt,https://www.goodreads.com/book/show/10412.He_s_Just_Not_That_Into_You,Nonfiction,Fiction,Other,Psychology
+The World Is Flat: A Brief History of the Twenty-first Century,Thomas L. Friedman,https://www.goodreads.com/book/show/1911.The_World_Is_Flat,Nonfiction,Other,Fantasy,Fiction
+Beyond Good and Evil,Friedrich Nietzsche,https://www.goodreads.com/book/show/12321.Beyond_Good_and_Evil,Philosophy,Inspirational,Science,Fantasy
+Lone Survivor: The Eyewitness Account of Operation Redwing and the Lost Heroes of SEAL Team 10,Marcus Luttrell,https://www.goodreads.com/book/show/711901.Lone_Survivor,Nonfiction,Other,Dark,Science Fiction
+The Gettysburg Address,Abraham Lincoln,https://www.goodreads.com/book/show/397.The_Gettysburg_Address,History,History,Other,Fiction
+Get Rich or Get Lucky,Max Nowaz,https://www.goodreads.com/book/show/33623824-get-rich-or-get-lucky,Fantasy,Fantasy,Science Fiction,Fiction
+Hard Times,Charles Dickens,https://www.goodreads.com/book/show/5344.Hard_Times,Classics,Fiction,Fantasy,Science
+"Dark Lover (Black Dagger Brotherhood, #1)",J.R. Ward,https://www.goodreads.com/book/show/42899.Dark_Lover,Romance,Other,Psychology,Fantasy
+We Should All Be Feminists,Chimamanda Ngozi Adichie,https://www.goodreads.com/book/show/22738563-we-should-all-be-feminists,Nonfiction,Fiction,Science,Drama
+Pigs in Heaven,Barbara Kingsolver,https://www.goodreads.com/book/show/14250.Pigs_in_Heaven,Fiction,Other,Fantasy,Psychology
+Eye for Eye (Talion #1),J.K. Franko,https://www.goodreads.com/book/show/43565225-eye-for-eye,Thriller,Psychology,Other,Fantasy
+A Little Life,Hanya Yanagihara,https://www.goodreads.com/book/show/22822858-a-little-life,Fiction,Psychology,Fantasy,Fiction
+A Moveable Feast,Ernest Hemingway,https://www.goodreads.com/book/show/4631.A_Moveable_Feast,Classics,Other,Psychology,Fiction
+"Hush, Hush (Hush, Hush, #1)",Becca Fitzpatrick,https://www.goodreads.com/book/show/6339664-hush-hush,Young Adult,Fiction,Other,Fantasy
+The Subtle Art of Not Giving a F*ck: A Counterintuitive Approach to Living a Good Life,Mark Manson,https://www.goodreads.com/book/show/28257707-the-subtle-art-of-not-giving-a-f-ck,Nonfiction,Humor,Fiction,Fantasy
+State of Fear,Michael Crichton,https://www.goodreads.com/book/show/15860.State_of_Fear,Fiction,Other,Psychology,Fiction
+"The Professor and the Madman: A Tale of Murder, Insanity and the Making of the Oxford English Dictionary",Simon Winchester,https://www.goodreads.com/book/show/25019.The_Professor_and_the_Madman,Nonfiction,Fantasy,Fiction,History
+The Hero With a Thousand Faces,Joseph Campbell,https://www.goodreads.com/book/show/588138.The_Hero_With_a_Thousand_Faces,Nonfiction,Fantasy,Other,Psychology
+"North and South (North and South, #1)",John Jakes,https://www.goodreads.com/book/show/159178.North_and_South,Historical Fiction,Other,Fantasy,Drama
+The Infinite Jeff: A Parable of Change (Part 1),Will Holcomb,https://www.goodreads.com/book/show/18150272-the-infinite-jeff,Spirituality,Religion,Other,Fiction
+"True Teryn (The Last Lumenian, #2)",S.G. Blaise,https://www.goodreads.com/book/show/61205183-true-teryn,Fantasy,Thriller,Business,Fiction
+After Dark,Haruki Murakami,https://www.goodreads.com/book/show/17803.After_Dark,Fiction,Thriller,Fantasy,Other
+"Stop! Don't Read This, It's Impossible!",Malcolm McCoard,https://www.goodreads.com/book/show/40988046-stop-don-t-read-this-it-s-impossible,Childrens,Fantasy,Fiction,Psychology
+Bound,Lucy Pireel,https://www.goodreads.com/book/show/17336143-bound,BDSM,BDSM,Business,Science
+A Year in Provence,Peter Mayle,https://www.goodreads.com/book/show/40189.A_Year_in_Provence,Travel,Fantasy,Fiction,Other
+"The Grand Delusion (Manufactured Identity, #2)",Heath Sommer,https://www.goodreads.com/book/show/9508678-the-grand-delusion,Mystery,Fantasy,Psychology,Mystery
+Insomnia,Stephen King,https://www.goodreads.com/book/show/10585.Insomnia,Horror,Psychology,Other,Science
+"Shadow Kiss (Vampire Academy, #3)",Richelle Mead,https://www.goodreads.com/book/show/2802316-shadow-kiss,Young Adult,Dark,Fantasy,Drama
+"Death on the Nile (Hercule Poirot, #18)",Agatha Christie,https://www.goodreads.com/book/show/131359.Death_on_the_Nile,Mystery,Health,Fiction,Psychology
+"The Rosie Project (Don Tillman, #1)",Graeme Simsion,https://www.goodreads.com/book/show/16181775-the-rosie-project,Fiction,Fantasy,Science,Horror
+The Dead Zone,Stephen King,https://www.goodreads.com/book/show/11573.The_Dead_Zone,Horror,Fantasy,Other,Fiction
+"The Mysterious Affair at Styles (Hercule Poirot, #1)",Agatha Christie,https://www.goodreads.com/book/show/16343.The_Mysterious_Affair_at_Styles,Mystery,Other,Mystery,Science
+Fangirl,Rainbow Rowell,https://www.goodreads.com/book/show/16068905-fangirl,Young Adult,Other,Fiction,Fantasy
+"The House of Hades (The Heroes of Olympus, #4)",Rick Riordan,https://www.goodreads.com/book/show/12127810-the-house-of-hades,Fantasy,Science,Fantasy,Horror
+The Tiger's Wife,Téa Obreht,https://www.goodreads.com/book/show/8366402-the-tiger-s-wife,Fiction,Mystery,Drama,Fantasy
+Empire of Pain: The Secret History of the Sackler Dynasty,Patrick Radden Keefe,https://www.goodreads.com/book/show/43868109-empire-of-pain,Nonfiction,Other,Fantasy,Fiction
+"A Discovery of Witches (All Souls, #1)",Deborah Harkness,https://www.goodreads.com/book/show/8667848-a-discovery-of-witches,Fantasy,Drama,Other,Science
+Time's Arrow,Martin Amis,https://www.goodreads.com/book/show/23031.Time_s_Arrow,Fiction,History,Fiction,Science
+In the Shadow of Man,Jane Goodall,https://www.goodreads.com/book/show/135486.In_the_Shadow_of_Man,Nonfiction,Science,Other,History
+A History of the World in 6 Glasses,Tom Standage,https://www.goodreads.com/book/show/3872.A_History_of_the_World_in_6_Glasses,History,Other,Fantasy,Science
+Can You Keep a Secret?,Sophie Kinsella,https://www.goodreads.com/book/show/33724.Can_You_Keep_a_Secret_,Chick Lit,Fantasy,Drama,Fiction
+"The Code of the Woosters (Jeeves, #7)",P.G. Wodehouse,https://www.goodreads.com/book/show/105986.The_Code_of_the_Woosters,Fiction,Fiction,Fantasy,Science Fiction
+"Pollyanna (Pollyanna, #1)",Eleanor H. Porter,https://www.goodreads.com/book/show/1000751.Pollyanna,Classics,Fantasy,Fiction,Drama
+In Farleigh Field,Rhys Bowen,https://www.goodreads.com/book/show/31287352-in-farleigh-field,Historical Fiction,Fantasy,Drama,Mystery
+In Search of Lost Time,Marcel Proust,https://www.goodreads.com/book/show/18796.In_Search_of_Lost_Time,Classics,Fiction,Fantasy,Other
+History of the Peloponnesian War,Thucydides,https://www.goodreads.com/book/show/261243.History_of_the_Peloponnesian_War,History,Other,Business,Writing
+The Grifters,Jim Thompson,https://www.goodreads.com/book/show/19161914-the-grifters,Fiction,Fantasy,Science,Fiction
+Off the Grid: The Catalyst,Brian  Courtney,https://www.goodreads.com/book/show/24856817-off-the-grid,New Adult,Fantasy,Drama,Other
+"Hannibal (Hannibal Lecter, #3)",Thomas  Harris,https://www.goodreads.com/book/show/32418.Hannibal,Horror,Other,Science Fiction,Science
+"You Are Not So Smart: Why You Have Too Many Friends on Facebook, Why Your Memory Is Mostly Fiction, and 46 Other Ways You're Deluding Yourself",David McRaney,https://www.goodreads.com/book/show/11709037-you-are-not-so-smart,Nonfiction,Other,Art,Humor
+Happiness Power: How to Unleash Your Power and Live a More Joyful Life,Robert Gill Jr.,https://www.goodreads.com/book/show/56076762-happiness-power,Self Help,Health,Writing,Other
+"Dom Wars: Round One (Dom Wars, #1)",Lucian Bane,https://www.goodreads.com/book/show/20935363-dom-wars,BDSM,Other,Fiction,Fantasy
+Secret Slave: Kidnapped and abused for 13 years. This is my story of survival.,Anna Ruston,https://www.goodreads.com/book/show/32951022-secret-slave,Nonfiction,Other,Thriller,Health
+Tears of the Silenced,Misty Griffin,https://www.goodreads.com/book/show/40974159-tears-of-the-silenced,Nonfiction,LGBT,Fiction,Horror
+BEHIND CLOSED DOORS: A Daughter's Story,Daniella Dechristopher,https://www.goodreads.com/book/show/39715777-behind-closed-doors,Nonfiction,Other,Fiction,Science
+Neither Here nor There: Travels in Europe,Bill Bryson,https://www.goodreads.com/book/show/27.Neither_Here_nor_There,Travel,Other,LGBT,Fiction
+The Invention of Wings,Sue Monk Kidd,https://www.goodreads.com/book/show/18079776-the-invention-of-wings,Historical Fiction,Horror,Fiction,Writing
+The Brain that Changes Itself: Stories of Personal Triumph from the Frontiers of Brain Science,Norman Doidge,https://www.goodreads.com/book/show/570172.The_Brain_that_Changes_Itself,Nonfiction,Other,Psychology,Science
+"Little Brother (Little Brother, #1)",Cory Doctorow,https://www.goodreads.com/book/show/954674.Little_Brother,Young Adult,Mystery,Fantasy,Fiction
+Curse of The Salute,Anastacia Moore,https://www.goodreads.com/book/show/17904495-curse-of-the-salute,Horror,Mystery,Dark,Other
+"Thud! (Discworld, #34; City Watch, #7)",Terry Pratchett,https://www.goodreads.com/book/show/62530.Thud_,Fantasy,Psychology,Fantasy,Horror
+"84, Charing Cross Road",Helene Hanff,https://www.goodreads.com/book/show/368916.84_Charing_Cross_Road,Nonfiction,Fiction,Fantasy,Science
+Bird by Bird: Some Instructions on Writing and Life,Anne Lamott,https://www.goodreads.com/book/show/12543.Bird_by_Bird,Writing,Fantasy,Writing,Horror
+Salt Sugar Fat: How the Food Giants Hooked Us,Michael  Moss,https://www.goodreads.com/book/show/15797397-salt-sugar-fat,Nonfiction,LGBT,Other,Thriller
+The Swiss Family Robinson,Johann David Wyss,https://www.goodreads.com/book/show/62111.The_Swiss_Family_Robinson,Classics,Fantasy,Fiction,Science
+The Accidental Tourist,Anne Tyler,https://www.goodreads.com/book/show/60792.The_Accidental_Tourist,Fiction,Psychology,Fantasy,Science
+The Casual Vacancy,J.K. Rowling,https://www.goodreads.com/book/show/13497818-the-casual-vacancy,Fiction,Psychology,Fiction,Fantasy
+The Little Book of Hygge: The Danish Way to Live Well,Meik Wiking,https://www.goodreads.com/book/show/30045683-the-little-book-of-hygge,Nonfiction,Psychology,Fantasy,Other
+"Tatiana and Alexander (The Bronze Horseman, #2)",Paullina Simons,https://www.goodreads.com/book/show/83143.Tatiana_and_Alexander,Historical Fiction,Fiction,Drama,Fantasy
+Ragtime,E.L. Doctorow,https://www.goodreads.com/book/show/175675.Ragtime,Fiction,Fantasy,Other,Psychology
+False Step,Victoria Helen Stone,https://www.goodreads.com/book/show/41723468-false-step,Thriller,Fantasy,Psychology,Fiction
+Angels,Denis Johnson,https://www.goodreads.com/book/show/9903.Angels,Fiction,Fiction,Psychology,Fantasy
+Understanding Comics: The Invisible Art,Scott McCloud,https://www.goodreads.com/book/show/102920.Understanding_Comics,Comics,Psychology,History,Science
+In a Sunburned Country,Bill Bryson,https://www.goodreads.com/book/show/24.In_a_Sunburned_Country,Travel,Other,Health,Fiction
+Mister Pip,Lloyd Jones,https://www.goodreads.com/book/show/543873.Mister_Pip,Fiction,Other,Science,Inspirational
+"Mr. Mercedes (Bill Hodges Trilogy, #1)",Stephen King,https://www.goodreads.com/book/show/18775247-mr-mercedes,Fiction,Other,Science,Humor
+When You Are Engulfed in Flames,David Sedaris,https://www.goodreads.com/book/show/1044355.When_You_Are_Engulfed_in_Flames,Humor,Other,Fiction,Nonfiction
+"Alice's Adventures in Wonderland (Alice's Adventures in Wonderland, #1)",Lewis Carroll,https://www.goodreads.com/book/show/6324090-alice-s-adventures-in-wonderland,Classics,Other,Fantasy,Psychology
+Firestarter,Stephen King,https://www.goodreads.com/book/show/233667.Firestarter,Horror,Science,Other,Writing
+"Shiver (The Wolves of Mercy Falls, #1)",Maggie Stiefvater,https://www.goodreads.com/book/show/6068551-shiver,Young Adult,Fiction,Psychology,Other
+The Onion Field,Joseph Wambaugh,https://www.goodreads.com/book/show/487445.The_Onion_Field,True Crime,Other,Fiction,Art
+"The End of Faith: Religion, Terror, and the Future of Reason",Sam Harris,https://www.goodreads.com/book/show/29501.The_End_of_Faith,Religion,Psychology,Art,Fiction
+Conduit (Emily Monroe #1),Angie Martin,https://www.goodreads.com/book/show/20986629-conduit,Mystery,Health,Psychology,Other
+"A Darker Shade of Magic (Shades of Magic, #1)",V.E. Schwab,https://www.goodreads.com/book/show/22055262-a-darker-shade-of-magic,Fantasy,Fantasy,Science Fiction,Psychology
+"Father Forgive Us, for We Know Not What We Do",Helmut Glavar,https://www.goodreads.com/book/show/54861271-father-forgive-us-for-we-know-not-what-we-do,Philosophy,Fantasy,Science,Contemporary
+These Three Words,Jess van der Hoech,https://www.goodreads.com/book/show/40527449-these-three-words,Nonfiction,Psychology,Fiction,Fantasy
+"Betrayal In Blue (Zachary Blake Legal Thriller, #3)",Mark M. Bello,https://www.goodreads.com/book/show/41591675-betrayal-in-blue,Contemporary,Other,Fiction,Psychology
+"The Magicians (The Magicians, #1)",Lev Grossman,https://www.goodreads.com/book/show/6101718-the-magicians,Fantasy,Fantasy,Fiction,Horror
+Shakespeare: The World as Stage,Bill Bryson,https://www.goodreads.com/book/show/135611.Shakespeare,Nonfiction,Other,Fiction,Science
+"Tomorrow, When the War Began (Tomorrow, #1)",John Marsden,https://www.goodreads.com/book/show/71865.Tomorrow_When_the_War_Began,Young Adult,Fiction,History,Fantasy
+From Time to Time,Daniel Mangena,https://www.goodreads.com/book/show/40003757-from-time-to-time,Inspirational,Science,Education,Other
+"Gone (Gone, #1)",Michael  Grant,https://www.goodreads.com/book/show/2536134.Gone,Young Adult,Other,Fiction,Health
+Grim Fairy Tales,Adam Nicke,https://www.goodreads.com/book/show/35760543-grim-fairy-tales,Classics,Dark,Fantasy,Contemporary
+"Annabel Horton, Lost Witch of Salem",Olivia Hardy Ray,https://www.goodreads.com/book/show/27371034-annabel-horton-lost-witch-of-salem,Other,Psychology,Fantasy,Horror
+Flash Boys: A Wall Street Revolt,Michael   Lewis,https://www.goodreads.com/book/show/24724602-flash-boys,Nonfiction,Fantasy,Fiction,Psychology
+"Parable of the Sower (Earthseed, #1)",Octavia E. Butler,https://www.goodreads.com/book/show/52397.Parable_of_the_Sower,Fiction,Inspirational,Other,Fiction
+Les Liaisons dangereuses,Pierre Choderlos de Laclos,https://www.goodreads.com/book/show/49540.Les_Liaisons_dangereuses,Classics,Other,Fiction,Art
+Words are our Sorcery,Karl Wiggins,https://www.goodreads.com/book/show/21911024-words-are-our-sorcery,Writing,Other,Humor,Art
+"Into the Wild (Warriors, #1)",Erin Hunter,https://www.goodreads.com/book/show/111332.Into_the_Wild,Fantasy,Fantasy,Psychology,Drama
+The Ugly American,Eugene Burdick,https://www.goodreads.com/book/show/86160.The_Ugly_American,Fiction,Fiction,Other,Science
+The Design of Everyday Things,Donald A. Norman,https://www.goodreads.com/book/show/840.The_Design_of_Everyday_Things,Other,Business,Other,Science
+The Loop,Nicholas Evans,https://www.goodreads.com/book/show/25422.The_Loop,Fiction,Business,Fantasy,Other
+"The Wedding (The Notebook, #2)",Nicholas Sparks,https://www.goodreads.com/book/show/3466.The_Wedding,Romance,Fantasy,Business,Science
+Gandhi: An Autobiography,Mahatma Gandhi,https://www.goodreads.com/book/show/112803.Gandhi,Biography,Fiction,Psychology,Art
+"Shanghai Girls (Shanghai Girls, #1)",Lisa See,https://www.goodreads.com/book/show/5960325-shanghai-girls,Historical Fiction,Inspirational,Fantasy,Fiction
+A Debt Free You,Steve Julien,https://www.goodreads.com/book/show/13818372-a-debt-free-you,Finance,Fiction,Finance,Fantasy
+Even Cowgirls Get the Blues,Tom Robbins,https://www.goodreads.com/book/show/7572.Even_Cowgirls_Get_the_Blues,Fiction,Fiction,Fantasy,Psychology
+"Dancing with The Field: Bringing Joy, Passion and Play into Everyday Life",Kris Kelkar,https://www.goodreads.com/book/show/45043077-dancing-with-the-field,Drama,Writing,Horror,Fantasy
+"Only Time Will Tell (The Clifton Chronicles, #1)",Jeffrey Archer,https://www.goodreads.com/book/show/10872085-only-time-will-tell,Fiction,Writing,Fiction,Science
+Getting to Yes: Negotiating Agreement Without Giving In,Roger Fisher,https://www.goodreads.com/book/show/313605.Getting_to_Yes,Business,Other,Fiction,Fantasy
+"Trust: Betrayed (Trust Trilogy, #2)",Cristiane Serruya,https://www.goodreads.com/book/show/17454163-trust,Romance,Horror,Other,Science
+"The 5th Wave (The 5th Wave, #1)",Rick Yancey,https://www.goodreads.com/book/show/16101128-the-5th-wave,Young Adult,Fiction,Other,Psychology
+Moon Tiger,Penelope Lively,https://www.goodreads.com/book/show/130028.Moon_Tiger,Fiction,Other,Fiction,Fantasy
+The Trumpet of the Swan,E.B. White,https://www.goodreads.com/book/show/24335.The_Trumpet_of_the_Swan,Classics,Other,Psychology,Science
+The Island of Dr. Moreau,H.G. Wells,https://www.goodreads.com/book/show/29981.The_Island_of_Dr_Moreau,Classics,Fantasy,Mystery,LGBT
+Consider the Lobster and Other Essays,David Foster Wallace,https://www.goodreads.com/book/show/6751.Consider_the_Lobster_and_Other_Essays,Nonfiction,Business,Other,Fiction
+Women & Power: A Manifesto,Mary Beard,https://www.goodreads.com/book/show/36525023-women-power,Nonfiction,Fiction,Horror,Science Fiction
+Stumbling on Happiness,Daniel Todd Gilbert,https://www.goodreads.com/book/show/56627.Stumbling_on_Happiness,Psychology,LGBT,Inspirational,Fiction
+King of the Wind: The Story of the Godolphin Arabian,Marguerite Henry,https://www.goodreads.com/book/show/423156.King_of_the_Wind,Fiction,Other,Science,Psychology
+Fear and Loathing on the Campaign Trail '72,Hunter S. Thompson,https://www.goodreads.com/book/show/7748.Fear_and_Loathing_on_the_Campaign_Trail_72,Nonfiction,Art,Other,Fiction
+Uncle Vanya,Anton Chekhov,https://www.goodreads.com/book/show/231560.Uncle_Vanya,Plays,Science,History,Art
+Little Red Riding Hood,Julie Mannino,https://www.goodreads.com/book/show/63930102-little-red-riding-hood,Romance,Fiction,Other,Fantasy
+Shake Hands with the Devil,Roméo Dallaire,https://www.goodreads.com/book/show/215758.Shake_Hands_with_the_Devil,Nonfiction,Other,Horror,History
+Congo,Michael Crichton,https://www.goodreads.com/book/show/7672.Congo,Fiction,Other,Fiction,Science
+What the Dog Saw and Other Adventures,Malcolm Gladwell,https://www.goodreads.com/book/show/6516450-what-the-dog-saw-and-other-adventures,Nonfiction,Other,Fantasy,Fiction
+"The Fabric of the Cosmos: Space, Time, and the Texture of Reality",Brian Greene,https://www.goodreads.com/book/show/22435.The_Fabric_of_the_Cosmos,Science,Science,Education,Fantasy
+The Missionary,Rowena Kinread,https://www.goodreads.com/book/show/57718015-the-missionary,Historical Fiction,Fantasy,Fiction,Psychology
+"Specials (Uglies, #3)",Scott Westerfeld,https://www.goodreads.com/book/show/24765.Specials,Young Adult,Fantasy,Psychology,Thriller
+"Running from Romeo (Romeo, #1)",Diane Mannino,https://www.goodreads.com/book/show/18053548-running-from-romeo,Romance,Psychology,LGBT,Fantasy
+Never Go With Your Gut: How Pioneering Leaders Make the Best Decisions and Avoid Business Disasters,Gleb Tsipursky,https://www.goodreads.com/book/show/44442886-never-go-with-your-gut,Business,Business,Psychology,Science
+"Destiny of the Republic: A Tale of Madness, Medicine and the Murder of a President",Candice Millard,https://www.goodreads.com/book/show/10335318-destiny-of-the-republic,History,Art,Fiction,Fantasy
+Smilla's Sense of Snow,Peter Hoeg,https://www.goodreads.com/book/show/124509.Smilla_s_Sense_of_Snow,Fiction,Other,Fiction,Psychology
+What Katy Did,Susan Coolidge,https://www.goodreads.com/book/show/730501.What_Katy_Did,Classics,Inspirational,Fantasy,LGBT
+The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,Daniel James Brown,https://www.goodreads.com/book/show/16158542-the-boys-in-the-boat,Nonfiction,Other,Humor,Fantasy
+Neil Patrick Harris: Choose Your Own Autobiography,Neil Patrick Harris,https://www.goodreads.com/book/show/20170296-neil-patrick-harris,Nonfiction,Fiction,Fantasy,Horror
+The Insult,Rupert Thomson,https://www.goodreads.com/book/show/285810.The_Insult,Fiction,Fiction,Science,Drama
+The Power of a Praying Woman,Stormie Omartian,https://www.goodreads.com/book/show/18054709-the-power-of-a-praying-woman,Christian,Health,Psychology,Spirituality
+This Is Your Brain on Music: The Science of a Human Obsession,Daniel J. Levitin,https://www.goodreads.com/book/show/141565.This_Is_Your_Brain_on_Music,Music,Other,Science,Health
+Lust for Life,Irving Stone,https://www.goodreads.com/book/show/79834.Lust_for_Life,Historical Fiction,Other,Fantasy,Psychology
+The Call of Cthulhu,H.P. Lovecraft,https://www.goodreads.com/book/show/15730101-the-call-of-cthulhu,Horror,Science Fiction,Other,Science
+The Interpretation of Dreams,Sigmund Freud,https://www.goodreads.com/book/show/93981.The_Interpretation_of_Dreams,Psychology,Other,Psychology,Fiction
+Cane River,Lalita Tademy,https://www.goodreads.com/book/show/5167.Cane_River,Historical Fiction,Other,Art,Fantasy
+"Good in Bed (Cannie Shapiro, #1)",Jennifer Weiner,https://www.goodreads.com/book/show/14748.Good_in_Bed,Chick Lit,Psychology,Contemporary,Paranormal
+We Were Soldiers Once... and Young: Ia Drang - The Battle that Changed the War in Vietnam,Harold G. Moore,https://www.goodreads.com/book/show/42512.We_Were_Soldiers_Once_and_Young,History,Other,Science,Fiction
+"China Rich Girlfriend (Crazy Rich Asians, #2)",Kevin Kwan,https://www.goodreads.com/book/show/22674105-china-rich-girlfriend,Fiction,Fiction,Horror,Science Fiction
+"Flow My Tears, the Policeman Said",Philip K. Dick,https://www.goodreads.com/book/show/22584.Flow_My_Tears_the_Policeman_Said,Science Fiction,Other,Writing,Psychology
+The Art of Fielding,Chad Harbach,https://www.goodreads.com/book/show/10996342-the-art-of-fielding,Fiction,Art,Music,Science
+Furiously Happy: A Funny Book About Horrible Things,Jenny  Lawson,https://www.goodreads.com/book/show/23848559-furiously-happy,Nonfiction,Fiction,Science Fiction,Fantasy
+"God Bless You, Mr. Rosewater",Kurt Vonnegut Jr.,https://www.goodreads.com/book/show/33290408-god-bless-you-mr-rosewater,Fiction,Other,Science,Science Fiction
+"Stalingrad: The Fateful Siege, 1942–1943",Antony Beevor,https://www.goodreads.com/book/show/542389.Stalingrad,History,Psychology,Other,History
+People Who Eat Darkness: The True Story of a Young Woman Who Vanished from the Streets of Tokyo--and the Evil That Swallowed Her Up,Richard Lloyd Parry,https://www.goodreads.com/book/show/18877989-people-who-eat-darkness,True Crime,Fiction,Fantasy,Science
+"Lilac Girls (Lilac Girls, #1)",Martha Hall Kelly,https://www.goodreads.com/book/show/25893693-lilac-girls,Historical Fiction,Science,Fiction,Horror
+"Zoroastrians' Fight for Survival (The Viking's Kurdish Love, #1)",Widad Akreyi,https://www.goodreads.com/book/show/55482749-zoroastrians-fight-for-survival,Historical Fiction,Fantasy,Other,Horror
+The Great Santini,Pat Conroy,https://www.goodreads.com/book/show/85448.The_Great_Santini,Fiction,Fantasy,Health,Psychology
+"First Contact (Aoleon The Martian Girl, #1)",Brent LeVasseur,https://www.goodreads.com/book/show/23874411-first-contact,Fantasy,Science,Thriller,Science Fiction
+Who's Afraid of Virginia Woolf?: Revised by the Author,Edward Albee,https://www.goodreads.com/book/show/14940.Who_s_Afraid_of_Virginia_Woolf_,Plays,Fantasy,Other,Fiction
+"A Court of Mist and Fury (A Court of Thorns and Roses, #2)",Sarah J. Maas,https://www.goodreads.com/book/show/17927395-a-court-of-mist-and-fury,Fantasy,Other,Fiction,Writing
+A Stolen Life,Jaycee Dugard,https://www.goodreads.com/book/show/11330361-a-stolen-life,Nonfiction,Fantasy,Mystery,LGBT
+"The Circle (The Circle, #1)",Dave Eggers,https://www.goodreads.com/book/show/18302455-the-circle,Fiction,Fiction,Fantasy,Science Fiction
+"Wherever You Go, There You Are: Mindfulness Meditation in Everyday Life",Jon Kabat-Zinn,https://www.goodreads.com/book/show/14096.Wherever_You_Go_There_You_Are,Nonfiction,Psychology,Science,Other
+"Zoroastrians' Fight for Survival (The Viking's Kurdish Love, #1)",Widad Akreyi,https://www.goodreads.com/book/show/57550531-zoroastrians-fight-for-survival,Historical Fiction,Fantasy,Other,Horror
+Homecoming: The Assiduous Quest of Tobias Hopkins - Part One,James Faro,https://www.goodreads.com/book/show/24985673-homecoming,Other,Other,Fiction,Science
+Child of God,Cormac McCarthy,https://www.goodreads.com/book/show/293625.Child_of_God,Fiction,Thriller,Contemporary,Art
+Can't Hurt Me: Master Your Mind and Defy the Odds,David Goggins,https://www.goodreads.com/book/show/41721428-can-t-hurt-me,Nonfiction,Other,Psychology,Fantasy
+Pygmy,Chuck Palahniuk,https://www.goodreads.com/book/show/4601396-pygmy,Fiction,Psychology,Drama,Fiction
+"Carling (The One True Child, #2)",L.C. Conn,https://www.goodreads.com/book/show/39787527-carling,Young Adult,Fantasy,Fiction,Psychology
+The Ultimate Religion,Gillian Dance,https://www.goodreads.com/book/show/52580991-the-ultimate-religion,Fiction,Fantasy,Other,Psychology
+"Why People Believe Weird Things: Pseudoscience, Superstition, and Other Confusions of Our Time",Michael Shermer,https://www.goodreads.com/book/show/89281.Why_People_Believe_Weird_Things,Science,Other,Psychology,Philosophy
+The Speed of Dark,Elizabeth Moon,https://www.goodreads.com/book/show/96063.The_Speed_of_Dark,Science Fiction,Art,Science,Health
+"Monstrous Regiment (Discworld, #31; Industrial Revolution, #3)",Terry Pratchett,https://www.goodreads.com/book/show/34511.Monstrous_Regiment,Fantasy,Fiction,Fantasy,Other
+A House in the Sky,Amanda Lindhout,https://www.goodreads.com/book/show/18039963-a-house-in-the-sky,Nonfiction,Other,Horror,Drama
+The Assistant,Elle Brace,https://www.goodreads.com/book/show/22079615-the-assistant,Romance,Psychology,Drama,Other
+"Hollow City (Miss Peregrine's Peculiar Children, #2)",Ransom Riggs,https://www.goodreads.com/book/show/23164983-hollow-city,Fantasy,Other,Psychology,Fantasy
+The Mother Tongue: English and How It Got That Way,Bill Bryson,https://www.goodreads.com/book/show/29.The_Mother_Tongue,Nonfiction,Other,Fiction,Writing
+The Charisma Myth: How Anyone Can Master the Art and Science of Personal Magnetism,Olivia Fox Cabane,https://www.goodreads.com/book/show/11910905-the-charisma-myth,Self Help,Science,Health,Psychology
+The Children of Men,P.D. James,https://www.goodreads.com/book/show/41913.The_Children_of_Men,Fiction,Fantasy,Drama,Other
+Punk 57,Penelope Douglas,https://www.goodreads.com/book/show/41021967-punk-57,Romance,Other,History,Psychology
+Rising Sun,Michael Crichton,https://www.goodreads.com/book/show/7668.Rising_Sun,Fiction,Business,Science,Science Fiction
+What We Think We Become,Durgesh Satpathy,https://www.goodreads.com/book/show/43196344-what-we-think-we-become,Self Help,Other,Psychology,Science
+Game Night,Cassidy Storm,https://www.goodreads.com/book/show/43492336-game-night,BDSM,Fiction,Other,Psychology
+"Buddha's Brain: The Practical Neuroscience of Happiness, Love, and Wisdom",Rick Hanson,https://www.goodreads.com/book/show/6796675-buddha-s-brain,Psychology,Science,Psychology,Business
+"Fifth Business (The Deptford Trilogy, #1)",Robertson Davies,https://www.goodreads.com/book/show/74406.Fifth_Business,Fiction,Business,Other,Science
+The Change (Blue River Chronicles #2),C.M. Meridian,https://www.goodreads.com/book/show/30975899-the-change,Other,Psychology,Fiction,Fantasy
+Every Man Dies Alone,Hans Fallada,https://www.goodreads.com/book/show/3344411-every-man-dies-alone,Fiction,Fiction,Fantasy,Horror
+"Smile (Smile, #1)",Raina Telgemeier,https://www.goodreads.com/book/show/6393631-smile,Graphic Novels,Fiction,Fantasy,Other
+"Goodbye, Things: The New Japanese Minimalism",Fumio Sasaki,https://www.goodreads.com/book/show/30231806-goodbye-things,Nonfiction,Humor,Other,Fiction
+The 7 Habits of Highly Effective Teens: The Ultimate Teenage Success Guide,Sean Covey,https://www.goodreads.com/book/show/783127.The_7_Habits_of_Highly_Effective_Teens,Self Help,Other,Art,Fiction
+The Blood of Flowers,Anita Amirrezvani,https://www.goodreads.com/book/show/348632.The_Blood_of_Flowers,Historical Fiction,Other,Fantasy,Fiction
+"Abhorsen (Abhorsen, #3)",Garth Nix,https://www.goodreads.com/book/show/334643.Abhorsen,Fantasy,Fantasy,Fiction,Science Fiction
+"The Blade Itself (The First Law, #1)",Joe Abercrombie,https://www.goodreads.com/book/show/944073.The_Blade_Itself,Fantasy,Fantasy,Other,Fiction
+"The Queen of the Damned (The Vampire Chronicles, #3)",Anne Rice,https://www.goodreads.com/book/show/43758.The_Queen_of_the_Damned,Horror,Vampires,Other,Fiction
+"The Trapped Girl (Tracy Crosswhite, #4)",Robert Dugoni,https://www.goodreads.com/book/show/30226698-the-trapped-girl,Mystery,Other,Thriller,Fiction
+Out Stealing Horses,Per Petterson,https://www.goodreads.com/book/show/398323.Out_Stealing_Horses,Fiction,Other,History,Fantasy
+"The Ersatz Elevator (A Series of Unfortunate Events, #6)",Lemony Snicket,https://www.goodreads.com/book/show/172327.The_Ersatz_Elevator,Fiction,Fiction,Horror,Science
+Gulp: Adventures on the Alimentary Canal,Mary Roach,https://www.goodreads.com/book/show/18377999-gulp,Nonfiction,Fiction,LGBT,Science
+"Children of the Mind (Ender's Saga, #4)",Orson Scott Card,https://www.goodreads.com/book/show/31360.Children_of_the_Mind,Science Fiction,Fiction,Other,Science
+The Futurological Congress: From the Memoirs of Ijon Tichy,Stanisław Lem,https://www.goodreads.com/book/show/733473.The_Futurological_Congress,Science Fiction,Science,Fiction,Other
+"To All the Boys I've Loved Before (To All the Boys I've Loved Before, #1)",Jenny Han,https://www.goodreads.com/book/show/15749186-to-all-the-boys-i-ve-loved-before,Romance,Fiction,Other,Psychology
+Marriage by Law,N.K. Pockett,https://www.goodreads.com/book/show/23330803-marriage-by-law,Romance,Fantasy,History,Psychology
+"Plainsong (Plainsong, #1)",Kent Haruf,https://www.goodreads.com/book/show/77156.Plainsong,Fiction,Fiction,Other,Fantasy
+Stepping Beyond Intention,Daniel Mangena,https://www.goodreads.com/book/show/41574189-stepping-beyond-intention,Nonfiction,Psychology,Science,Other
+The Shoemaker's Wife,Adriana Trigiani,https://www.goodreads.com/book/show/13127599-the-shoemaker-s-wife,Historical Fiction,Fiction,Fantasy,Horror
+As You Wish: Inconceivable Tales from the Making of The Princess Bride,Cary Elwes,https://www.goodreads.com/book/show/21412202-as-you-wish,Nonfiction,Science,Horror,Fantasy
+"Branded (Sinners, #1)",Abi Ketner,https://www.goodreads.com/book/show/17402117-branded,Dystopia,Fiction,Other,Fantasy
+"Second Foundation (Foundation, #3)",Isaac Asimov,https://www.goodreads.com/book/show/29580.Second_Foundation,Science Fiction,Psychology,Fantasy,History
+"The Wishing Spell (The Land of Stories, #1)",Chris Colfer,https://www.goodreads.com/book/show/11607446-the-wishing-spell,Fantasy,Other,Fiction,Fantasy
+Why I Am Not a Christian and Other Essays on Religion and Related Subjects,Bertrand Russell,https://www.goodreads.com/book/show/472025.Why_I_Am_Not_a_Christian_and_Other_Essays_on_Religion_and_Related_Subjects,Philosophy,Drama,Poetry,Fiction
+"The Miniaturist (The Miniaturist, #1)",Jessie Burton,https://www.goodreads.com/book/show/18498569-the-miniaturist,Historical Fiction,Art,Fiction,Fantasy
+The Wild Duck,Henrik Ibsen,https://www.goodreads.com/book/show/197120.The_Wild_Duck,Plays,Psychology,Other,Fiction
+The Baron in the Trees,Italo Calvino,https://www.goodreads.com/book/show/9804.The_Baron_in_the_Trees,Fiction,Other,Science,Fiction
+Tenth of December,George Saunders,https://www.goodreads.com/book/show/13641208-tenth-of-december,Short Stories,Other,Horror,Science
+The Torah Codes,Ezra Barany,https://www.goodreads.com/book/show/10915826-the-torah-codes,Mystery,Fiction,Fantasy,Psychology
+"Twisted (Twisted, #1)",Lola Smirnova,https://www.goodreads.com/book/show/21446984-twisted,Dark,Psychology,New Adult,Other
+"Choices 86,400 a day",Lauren  Alexander,https://www.goodreads.com/book/show/13113312-choices-86-400-a-day,Philosophy,Fantasy,Science,Fiction
+"The Hourglass Throne (The Tarot Sequence, #3)",K.D. Edwards,https://www.goodreads.com/book/show/59365449-the-hourglass-throne,Fantasy,Fantasy,Humor,Other
+First Night of Summer,Landon Parham,https://www.goodreads.com/book/show/17466895-first-night-of-summer,Thriller,Inspirational,Other,Writing
+Prometheus Bound,Aeschylus,https://www.goodreads.com/book/show/297593.Prometheus_Bound,Classics,Fiction,Other,Drama
+Testament of Youth,Vera Brittain,https://www.goodreads.com/book/show/374388.Testament_of_Youth,Nonfiction,Other,Fiction,Art
+Trust: Pandora's Box (TRUST Trilogy #3; TRUST Universe #6-8),Cristiane Serruya,https://www.goodreads.com/book/show/17801272-trust,Romance,Fantasy,Psychology,Mystery
+"Titus Groan (Gormenghast, #1)",Mervyn Peake,https://www.goodreads.com/book/show/39063.Titus_Groan,Fantasy,Psychology,Other,Fantasy
+How to Talk So Kids Will Listen & Listen So Kids Will Talk,Adele Faber,https://www.goodreads.com/book/show/769016.How_to_Talk_So_Kids_Will_Listen_Listen_So_Kids_Will_Talk,Parenting,Health,Business,Fantasy
+The Botany of Desire: A Plant's-Eye View of the World,Michael Pollan,https://www.goodreads.com/book/show/41021145-the-botany-of-desire,Nonfiction,Psychology,Other,Science
+The Invisible Life of Addie LaRue,V.E. Schwab,https://www.goodreads.com/book/show/50623864-the-invisible-life-of-addie-larue,Fantasy,Fantasy,Other,Fiction
+"Reached (Matched, #3)",Ally Condie,https://www.goodreads.com/book/show/13125947-reached,Young Adult,Psychology,Other,Fiction
+"Forrest Gump (Forrest Gump, #1)",Winston Groom,https://www.goodreads.com/book/show/186190.Forrest_Gump,Fiction,Humor,Philosophy,Drama
+Kokoro,Natsume Sōseki,https://www.goodreads.com/book/show/762476.Kokoro,Fiction,Other,Poetry,Philosophy
+How to Think about the Great Ideas: From the Great Books of Western Civilization,Mortimer J. Adler,https://www.goodreads.com/book/show/136043.How_to_Think_about_the_Great_Ideas,Philosophy,Philosophy,History,Art
+"The Summer Garden (The Bronze Horseman, #3)",Paullina Simons,https://www.goodreads.com/book/show/608216.The_Summer_Garden,Historical Fiction,Dark,Horror,Other
+Start Where You Are: A Guide to Compassionate Living,Pema Chödrön,https://www.goodreads.com/book/show/815715.Start_Where_You_Are,Other,Psychology,Other,Business
+Blood Fund: A Novel,R.C. Westyn,https://www.goodreads.com/book/show/36577510-blood-fund,Novels,Fiction,Fantasy,Horror
+The Dragon Storm - Gates,Anthony DiPaolo,https://www.goodreads.com/book/show/62606951-the-dragon-storm---gates,Fantasy,Other,Fiction,Psychology
+The Three Stigmata of Palmer Eldritch,Philip K. Dick,https://www.goodreads.com/book/show/14185.The_Three_Stigmata_of_Palmer_Eldritch,Science Fiction,Christian,Fiction,Music
+Songs of Innocence and of Experience,William Blake,https://www.goodreads.com/book/show/171547.Songs_of_Innocence_and_of_Experience,Poetry,Science,Other,Animals
+"The Mysterious Benedict Society and the Perilous Journey (The Mysterious Benedict Society, #2)",Trenton Lee Stewart,https://www.goodreads.com/book/show/2159225.The_Mysterious_Benedict_Society_and_the_Perilous_Journey,Mystery,Mystery,Contemporary,Psychology
+By the River Piedra I Sat Down and Wept,Paulo Coelho,https://www.goodreads.com/book/show/1428.By_the_River_Piedra_I_Sat_Down_and_Wept,Fiction,Other,Fiction,Fantasy
+My Graphic Bipolar Fantasies: & Other Short Stories,R.B. Le`Deach,https://www.goodreads.com/book/show/59834110-my-graphic-bipolar-fantasies,Drama,Fantasy,Psychology,Fiction
+I Thought It Was Just Me: Women Reclaiming Power and Courage in a Culture of Shame,Brené Brown,https://www.goodreads.com/book/show/279308.I_Thought_It_Was_Just_Me,Nonfiction,Other,Fantasy,Fiction
+"The Demon King (Seven Realms, #1)",Cinda Williams Chima,https://www.goodreads.com/book/show/6342491-the-demon-king,Fantasy,Fantasy,Drama,Science
+A Single Shard,Linda Sue Park,https://www.goodreads.com/book/show/785453.A_Single_Shard,Historical Fiction,Fantasy,Fiction,Drama
+The First Fifteen Lives of Harry August,Claire North,https://www.goodreads.com/book/show/20706317-the-first-fifteen-lives-of-harry-august,Science Fiction,Fiction,Fantasy,Other
+"Women, Race & Class",Angela Y. Davis,https://www.goodreads.com/book/show/635635.Women_Race_Class,Feminism,Art,Other,Feminism
+Martin Swans Diary: Black Water Crossing,Kyle Keyes,https://www.goodreads.com/book/show/11424443-martin-swans-diary,Fiction,Other,Psychology,Fiction
+A Woman to Blame,Vincent Panettiere,https://www.goodreads.com/book/show/52841333-a-woman-to-blame,Mystery,Other,Fiction,Science
+The Bonesetter's Daughter,Amy Tan,https://www.goodreads.com/book/show/12555.The_Bonesetter_s_Daughter,Fiction,Fantasy,Fiction,Psychology
+The Untethered Soul: The Journey Beyond Yourself,Michael A. Singer,https://www.goodreads.com/book/show/1963638.The_Untethered_Soul,Self Help,Other,Psychology,Fiction
+The Sailor Who Fell from Grace with the Sea,Yukio Mishima,https://www.goodreads.com/book/show/162332.The_Sailor_Who_Fell_from_Grace_with_the_Sea,Fiction,Psychology,Other,Business
+"Lethal White (Cormoran Strike, #4)",Robert Galbraith,https://www.goodreads.com/book/show/28170940-lethal-white,Mystery,Other,Humor,Horror
+Darwin's Dangerous Idea: Evolution and the Meanings of Life,Daniel C. Dennett,https://www.goodreads.com/book/show/2068.Darwin_s_Dangerous_Idea,Science,Psychology,Other,Science
+The Princess Diarist,Carrie Fisher,https://www.goodreads.com/book/show/26025989-the-princess-diarist,Nonfiction,Horror,Science Fiction,Fantasy
+Hinds' Feet on High Places,Hannah Hurnard,https://www.goodreads.com/book/show/821056.Hinds_Feet_on_High_Places,Christian,Psychology,Fantasy,Science
+Mandy,Julie Andrews Edwards,https://www.goodreads.com/book/show/10332.Mandy,Fiction,Fiction,Other,Psychology
+"Wolf Brother (Chronicles of Ancient Darkness, #1)",Michelle Paver,https://www.goodreads.com/book/show/295305.Wolf_Brother,Fantasy,Fantasy,Fiction,Other
+The Hitchhiker's Guide to the Galaxy: A Trilogy in Four Parts,Douglas Adams,https://www.goodreads.com/book/show/841628.The_Hitchhiker_s_Guide_to_the_Galaxy,Science Fiction,Art,Science,Fantasy
+Amazonia,James Rollins,https://www.goodreads.com/book/show/294047.Amazonia,Thriller,Other,Psychology,Fiction
+"Junie B. Jones and the  Stupid Smelly Bus (Junie B. Jones, #1)",Barbara Park,https://www.goodreads.com/book/show/958277.Junie_B_Jones_and_the_Stupid_Smelly_Bus,Childrens,Fantasy,Science,Business
+"Written in My Own Heart's Blood (Outlander, #8)",Diana Gabaldon,https://www.goodreads.com/book/show/11710373-written-in-my-own-heart-s-blood,Historical Fiction,Other,Fantasy,Fiction
+Richard II,William Shakespeare,https://www.goodreads.com/book/show/82397.Richard_II,Plays,Drama,Fantasy,Romance
+The Practicing Mind: Bringing Discipline and Focus into Your Life,Thomas M. Sterner,https://www.goodreads.com/book/show/335864.The_Practicing_Mind,Self Help,Fiction,Other,Horror
+"Wings (Wings, #1)",Aprilynne Pike,https://www.goodreads.com/book/show/5056084-wings,Fantasy,Romance,Psychology,Science
+"Gone, Baby, Gone (Kenzie & Gennaro, #4)",Dennis Lehane,https://www.goodreads.com/book/show/425123.Gone_Baby_Gone,Mystery,Fantasy,Psychology,Fiction
+Downright Delinquents,Lauren Jackson,https://www.goodreads.com/book/show/27851253-downright-delinquents,Young Adult,Drama,Psychology,Fiction
+Anathema Rhodes: Dreams,Iimani David,https://www.goodreads.com/book/show/6238105-anathema-rhodes,Fiction,Fiction,Other,Drama
+The Line Between (The Line Between #1),Tosca Lee,https://www.goodreads.com/book/show/38355304-the-line-between,Thriller,Science Fiction,Fantasy,Science
+Secrets of Jewish Wealth Revealed!,Celso Cukierkorn,https://www.goodreads.com/book/show/9972090-secrets-of-jewish-wealth-revealed,Other,Science,Psychology,Spirituality
+Disclaimer,Renée Knight,https://www.goodreads.com/book/show/23346719-disclaimer,Thriller,Fiction,Other,Mystery
+Little Guide to Unhip,K.J. Rigby,https://www.goodreads.com/book/show/8602677-little-guide-to-unhip,Humor,Fiction,Psychology,Fantasy
+Shangri-La Trailer Park,John Zunski,https://www.goodreads.com/book/show/12488600-shangri-la-trailer-park,Fiction,Psychology,Fiction,Other
+What I Talk About When I Talk About Running,Haruki Murakami,https://www.goodreads.com/book/show/2195464.What_I_Talk_About_When_I_Talk_About_Running,Nonfiction,History,Fantasy,Other
+Know My Name,Chanel Miller,https://www.goodreads.com/book/show/50196744-know-my-name,Nonfiction,Horror,Other,Science
+On the Jellicoe Road,Melina Marchetta,https://www.goodreads.com/book/show/1162022.On_the_Jellicoe_Road,Young Adult,Science,Fantasy,Horror
+"Wool (Wool, #1)",Hugh Howey,https://www.goodreads.com/book/show/12287209-wool,Science Fiction,Psychology,Science,Other
+Mindfulness: An Eight-Week Plan for Finding Peace in a Frantic World,J. Mark G. Williams,https://www.goodreads.com/book/show/11350120-mindfulness,Nonfiction,Psychology,Spirituality,Philosophy
+Cranford,Elizabeth Gaskell,https://www.goodreads.com/book/show/182381.Cranford,Classics,Fantasy,Drama,Fiction
+Little Princes: One Man's Promise to Bring Home the Lost Children of Nepal,Conor Grennan,https://www.goodreads.com/book/show/8564644-little-princes,Nonfiction,Fiction,LGBT,Fantasy
+The Sun Is Also a Star,Nicola Yoon,https://www.goodreads.com/book/show/28763485-the-sun-is-also-a-star,Young Adult,Other,Fiction,Science
+"Comet in Moominland (The Moomins, #2)",Tove Jansson,https://www.goodreads.com/book/show/1003725.Comet_in_Moominland,Fantasy,Science,Fantasy,Mystery
+Private Peaceful,Michael Morpurgo,https://www.goodreads.com/book/show/1048645.Private_Peaceful,Historical Fiction,Fantasy,Other,Fiction
+Arminius and Thusnelda Versus Rome,Michael G. Kramer,https://www.goodreads.com/book/show/57640572-arminius-and-thusnelda-versus-rome,Historical Fiction,Fantasy,Science,Horror
+Ocean Sea,Alessandro Baricco,https://www.goodreads.com/book/show/208631.Ocean_Sea,Fiction,Other,Fiction,Psychology
+The Myth of Sisyphus,Albert Camus,https://www.goodreads.com/book/show/91950.The_Myth_of_Sisyphus,Philosophy,Philosophy,Fantasy,Psychology
+The Tattooist of Auschwitz,Heather   Morris,https://www.goodreads.com/book/show/35523006-the-tattooist-of-auschwitz,Historical Fiction,Other,Horror,Fiction
+The Caine Mutiny,Herman Wouk,https://www.goodreads.com/book/show/368772.The_Caine_Mutiny,Fiction,Other,Business,Science
+The Truth About Forever,Sarah Dessen,https://www.goodreads.com/book/show/51737.The_Truth_About_Forever,Young Adult,Mystery,Psychology,Fantasy
+No Great Mischief,Alistair MacLeod,https://www.goodreads.com/book/show/10955239-no-great-mischief,Fiction,Other,Art,Inspirational
+Welcome to the Monkey House,Kurt Vonnegut Jr.,https://www.goodreads.com/book/show/4985.Welcome_to_the_Monkey_House,Fiction,Psychology,Business,Science
+Address Unknown,Kathrine Kressmann Taylor,https://www.goodreads.com/book/show/114437.Address_Unknown,Fiction,Psychology,Fiction,Fantasy
+The Ones Who Walk Away from Omelas,Ursula K. Le Guin,https://www.goodreads.com/book/show/92625.The_Ones_Who_Walk_Away_from_Omelas,Short Stories,Other,LGBT,Science
+The Nanny Song,Misty Mount,https://www.goodreads.com/book/show/33270582-the-nanny-song,Fiction,Mystery,Thriller,Fiction
+"Punished by Rewards: The Trouble with Gold Stars, Incentive Plans, A's, Praise and Other Bribes",Alfie Kohn,https://www.goodreads.com/book/show/541132.Punished_by_Rewards,Parenting,Psychology,Other,Fiction
+What Every Body is Saying: An Ex-FBI Agent's Guide to Speed-Reading People,Joe Navarro,https://www.goodreads.com/book/show/1173576.What_Every_Body_is_Saying,Psychology,Philosophy,History,Science Fiction
+Relentless: From Good to Great to Unstoppable (Tim Grover Winning Series),Tim S. Grover,https://www.goodreads.com/book/show/17354208-relentless,Self Help,Contemporary,Crime,Writing
+In the Country of Last Things,Paul Auster,https://www.goodreads.com/book/show/19486.In_the_Country_of_Last_Things,Fiction,Fantasy,Psychology,Other
+The Ball and the Cross,G.K. Chesterton,https://www.goodreads.com/book/show/259052.The_Ball_and_the_Cross,Fiction,Science,Other,Fiction
+How to Make People Like You in 90 Seconds or Less,Nicholas Boothman,https://www.goodreads.com/book/show/181727.How_to_Make_People_Like_You_in_90_Seconds_or_Less,Self Help,Psychology,Horror,Other
+One Plus One,Jojo Moyes,https://www.goodreads.com/book/show/23359964-one-plus-one,Fiction,Fiction,Science,Science Fiction
+"The Naturalist (The Naturalist, #1)",Andrew Mayne,https://www.goodreads.com/book/show/34330645-the-naturalist,Mystery,Science,Fiction,Fantasy
+"The 101 Dalmatians (The Hundred and One Dalmatians, #1)",Dodie Smith,https://www.goodreads.com/book/show/511614.The_101_Dalmatians,Classics,Fantasy,Other,Drama
+Empire of the Sun,J.G. Ballard,https://www.goodreads.com/book/show/56674.Empire_of_the_Sun,Fiction,Psychology,Fantasy,History
+Gerald's Game,Stephen King,https://www.goodreads.com/book/show/32692.Gerald_s_Game,Horror,Psychology,Other,Fiction
+Come as You Are: The Surprising New Science that Will Transform Your Sex Life,Emily Nagoski,https://www.goodreads.com/book/show/22609341-come-as-you-are,Nonfiction,Fantasy,Fiction,Drama
+Touching the Void: The True Story of One Man's Miraculous Survival,Joe Simpson,https://www.goodreads.com/book/show/18600.Touching_the_Void,Nonfiction,Psychology,Science,Education
+The Winter People,Jennifer  McMahon,https://www.goodreads.com/book/show/18007535-the-winter-people,Horror,Fantasy,Fiction,History
+De Profundis,Oscar Wilde,https://www.goodreads.com/book/show/323455.De_Profundis,Classics,Fantasy,Fiction,Science
+Broken for You,Stephanie Kallos,https://www.goodreads.com/book/show/96702.Broken_for_You,Fiction,Fiction,Other,Horror
+The Gate to Women's Country,Sheri S. Tepper,https://www.goodreads.com/book/show/104344.The_Gate_to_Women_s_Country,Science Fiction,Fiction,Philosophy,Fantasy
+Unlimited Power: The New Science Of Personal Achievement,Anthony Robbins,https://www.goodreads.com/book/show/8676.Unlimited_Power,Self Help,Science,Horror,Philosophy
+"The Girl Who Takes an Eye for an Eye (Millennium, #5)",David Lagercrantz,https://www.goodreads.com/book/show/32599492-the-girl-who-takes-an-eye-for-an-eye,Fiction,Fantasy,Psychology,Drama
+"Tales of Nevèrÿon (Return to Nevèrÿon, #1)",Samuel R. Delany,https://www.goodreads.com/book/show/85866.Tales_of_Nev_r_on,Fantasy,Fiction,Fantasy,History
+Invisible Women: Data Bias in a World Designed for Men,Caroline Criado Pérez,https://www.goodreads.com/book/show/41104077-invisible-women,Nonfiction,Other,Business,Inspirational
+The View from Saturday,E.L. Konigsburg,https://www.goodreads.com/book/show/4538.The_View_from_Saturday,Young Adult,Science,Horror,Other
+"Bad Luck and Trouble (Jack Reacher, #11)",Lee Child,https://www.goodreads.com/book/show/108942.Bad_Luck_and_Trouble,Thriller,Drama,Psychology,Other
+The First Fifteen Lives of Harry August,Claire North,https://www.goodreads.com/book/show/35066358-the-first-fifteen-lives-of-harry-august,Science Fiction,Fiction,Fantasy,Other
+"First Family (Sean King & Michelle Maxwell, #4)",David Baldacci,https://www.goodreads.com/book/show/5509321-first-family,Fiction,Fantasy,Fiction,Horror
+Snow Country,Yasunari Kawabata,https://www.goodreads.com/book/show/14028.Snow_Country,Fiction,Fantasy,LGBT,Psychology
+Inés of My Soul,Isabel Allende,https://www.goodreads.com/book/show/3300.In_s_of_My_Soul,Historical Fiction,Fantasy,Horror,Drama
+Saving Grace,Julie Garwood,https://www.goodreads.com/book/show/133241.Saving_Grace,Historical Romance,Other,Fiction,LGBT
+Altar of Eden,James Rollins,https://www.goodreads.com/book/show/6287290-altar-of-eden,Thriller,Fantasy,Fiction,Horror
+The Unknown Soldier,Väinö Linna,https://www.goodreads.com/book/show/422728.The_Unknown_Soldier,Classics,Other,Fiction,Science
+Wonder Boys,Michael Chabon,https://www.goodreads.com/book/show/16707.Wonder_Boys,Fiction,Drama,Fiction,Fantasy
+No Exit,Taylor  Adams,https://www.goodreads.com/book/show/35522836-no-exit,Thriller,Thriller,Mystery,Fantasy
+Fear and Trembling,Søren Kierkegaard,https://www.goodreads.com/book/show/24965.Fear_and_Trembling,Philosophy,Fantasy,Fiction,Psychology
+"Full Catastrophe Living: Using the Wisdom of Your Body and Mind to Face Stress, Pain, and Illness",Jon Kabat-Zinn,https://www.goodreads.com/book/show/41016873-full-catastrophe-living,Nonfiction,Fantasy,Romance,Humor
+"Dark Sacred Night (Harry Bosch, #21; Renée Ballard, #2; Harry Bosch Universe, #31)",Michael Connelly,https://www.goodreads.com/book/show/38204691-dark-sacred-night,Mystery,Other,Fantasy,Business
+"Forever Peace (The Forever War, #3)",Joe Haldeman,https://www.goodreads.com/book/show/21618.Forever_Peace,Science Fiction,Other,Science,Fantasy
+"Women, Food and God: An Unexpected Path to Almost Everything",Geneen Roth,https://www.goodreads.com/book/show/6758423-women-food-and-god,Nonfiction,History,Fantasy,Fiction
+"The Silkworm (Cormoran Strike, #2)",Robert Galbraith,https://www.goodreads.com/book/show/18214414-the-silkworm,Mystery,Other,Fiction,Crime
+"A Wind in the Door (Time Quintet, #2)",Madeleine L'Engle,https://www.goodreads.com/book/show/18130.A_Wind_in_the_Door,Fantasy,Fantasy,Other,Philosophy
+Fatherland,Robert   Harris,https://www.goodreads.com/book/show/56842.Fatherland,Fiction,Fiction,Fantasy,Drama
+The Tartar Steppe,Dino Buzzati,https://www.goodreads.com/book/show/83017.The_Tartar_Steppe,Fiction,Fiction,Fantasy,Psychology
+"Angels Flight (Harry Bosch, #6; Harry Bosch Universe, #7)",Michael Connelly,https://www.goodreads.com/book/show/32502.Angels_Flight,Mystery,Health,Fantasy,Psychology
+Married to the Bad Boy,Letty Scott,https://www.goodreads.com/book/show/23601385-married-to-the-bad-boy,Romance,Drama,Fiction,Fantasy
+"Rainbow Valley (Anne of Green Gables, #7)",L.M. Montgomery,https://www.goodreads.com/book/show/77395.Rainbow_Valley,Classics,Romance,Fantasy,Science
+"Rise of the Evening Star (Fablehaven, #2)",Brandon Mull,https://www.goodreads.com/book/show/784911.Rise_of_the_Evening_Star,Fantasy,Fantasy,Fiction,Psychology
+The Monk,Matthew Gregory Lewis,https://www.goodreads.com/book/show/93157.The_Monk,Classics,Psychology,Horror,Fantasy
+"Furies of Calderon (Codex Alera, #1)",Jim Butcher,https://www.goodreads.com/book/show/29396.Furies_of_Calderon,Fantasy,Fantasy,Fiction,Drama
+Fe Fi FOE Comes,William C. Samples,https://www.goodreads.com/book/show/4934651-fe-fi-foe-comes,Philosophy,Fiction,Psychology,Science
+"The Alpha and the Omega: An absurd philosophical tale about God, the end of the world, and what's on the other planets",H.M. Charley Ada,https://www.goodreads.com/book/show/22712011-the-alpha-and-the-omega,Fantasy,Fiction,Science,Other
+"Manage My Emotions: What I Wish I'd Learned in School about Anger, Fear and Love",Kenneth J. Martz,https://www.goodreads.com/book/show/55298552-manage-my-emotions,Self Help,Psychology,Other,Fantasy
+Refined,Tracie Breaux,https://www.goodreads.com/book/show/60232569-refined,Memoir,Thriller,Science,Other
+"Breaking Kate (Acceptance, #1)",D. Kelly,https://www.goodreads.com/book/show/19198761-breaking-kate,Romance,Science,Drama,Fantasy
+"Horn-Horn (Horn-Horn, #1)",A.D.T. McLellan,https://www.goodreads.com/book/show/55777051-horn-horn,Fantasy,Fantasy,Fiction,Health
+"Crushed (Rushed, #2)",Gina Robinson,https://www.goodreads.com/book/show/23285789-crushed,Romance,Other,Psychology,Horror
+Spy... for Nobody!: Sixteen Years in the Syrian Intelligence,Basel Saneeb,https://www.goodreads.com/book/show/55534840-spy-for-nobody,Biography,Writing,Science,Fantasy
+"Mirage Beyond Flames (Coriola, #1)",Melinda De Ross,https://www.goodreads.com/book/show/18928810-mirage-beyond-flames,Romance,Fiction,Science Fiction,Fantasy
+"Aegis Rising (The Aegis League, #1)",S.S. Segran,https://www.goodreads.com/book/show/22500587-aegis-rising,Fantasy,Other,Fantasy,Dark
+Daniel Deronda,George Eliot,https://www.goodreads.com/book/show/304.Daniel_Deronda,Classics,Psychology,Fantasy,Science
+The Sentinel,Arthur C. Clarke,https://www.goodreads.com/book/show/149070.The_Sentinel,Other,Fantasy,Fiction,Science Fiction
+The World Peace Diet: Eating for Spiritual Health and Social Harmony,Will Tuttle,https://www.goodreads.com/book/show/359642.The_World_Peace_Diet,Nonfiction,Health,Fiction,Fantasy
+Love & Misadventure,Lang Leav,https://www.goodreads.com/book/show/18003300-love-misadventure,Poetry,Fantasy,Other,Science
+Texas,James A. Michener,https://www.goodreads.com/book/show/12659.Texas,Historical Fiction,Science,Horror,Fantasy
+The Heretic's Daughter,Kathleen Kent,https://www.goodreads.com/book/show/3181953-the-heretic-s-daughter,Historical Fiction,Contemporary,Other,Christian
+The Paying Guests,Sarah Waters,https://www.goodreads.com/book/show/20821087-the-paying-guests,Historical Fiction,Science,Psychology,Drama
+"The Six Sacred Stones (Jack West Jr, #2)",Matthew Reilly,https://www.goodreads.com/book/show/617526.The_Six_Sacred_Stones,Thriller,Other,Science,Science Fiction
+Danny and the Dinosaur,Syd Hoff,https://www.goodreads.com/book/show/858037.Danny_and_the_Dinosaur,Picture Books,Other,Fantasy,Science
+The Knowledge of the Holy,A.W. Tozer,https://www.goodreads.com/book/show/666758.The_Knowledge_of_the_Holy,Christian,Christian,Spirituality,Other
+"So B. It (So B. It, #1)",Sarah Weeks,https://www.goodreads.com/book/show/237320.So_B_It,Young Adult,Other,Health,Psychology
+"Belonging (Temptation, #2)",Karen Ann Hopkins,https://www.goodreads.com/book/show/15774969-belonging,Young Adult,Inspirational,Humor,Horror
+As You Like It,William Shakespeare,https://www.goodreads.com/book/show/42607.As_You_Like_It,Classics,Science,Horror,Romance
+"Her Forbidden Rockstar (Sand & Clay, #1)",Sarah  Robinson,https://www.goodreads.com/book/show/18464372-her-forbidden-rockstar,Romance,Other,Science,Music
+"A Court of Mist and Fury (A Court of Thorns and Roses, #2)",Sarah J. Maas,https://www.goodreads.com/book/show/50659468-a-court-of-mist-and-fury,Fantasy,Fiction,Horror,Other
+The Portable Atheist: Essential Readings for the Nonbeliever,Christopher Hitchens,https://www.goodreads.com/book/show/1566053.The_Portable_Atheist,Nonfiction,Other,Politics,Art
+Hoot,Carl Hiaasen,https://www.goodreads.com/book/show/13083.Hoot,Young Adult,Other,Fiction,Psychology
+The Cave,José Saramago,https://www.goodreads.com/book/show/2531.The_Cave,Fiction,Science,LGBT,Fiction
+Salomé,Oscar Wilde,https://www.goodreads.com/book/show/67762.Salom_,Plays,Other,Mystery,Horror
+"The Face of a Stranger (William Monk, #1)",Anne Perry,https://www.goodreads.com/book/show/583883.The_Face_of_a_Stranger,Mystery,Fantasy,Other,Crime
+When: The Scientific Secrets of Perfect Timing,Daniel H. Pink,https://www.goodreads.com/book/show/35412097-when,Nonfiction,Other,Fantasy,Art
+Women Who Love Too Much: When You Keep Wishing and Hoping He'll Change,Robin Norwood,https://www.goodreads.com/book/show/239509.Women_Who_Love_Too_Much,Psychology,Psychology,Other,Fiction
+E-Squared: Nine Do-It-Yourself Energy Experiments That Prove Your Thoughts Create Your Reality,Pam Grout,https://www.goodreads.com/book/show/15814383-e-squared,Nonfiction,Writing,Spirituality,Other
+Cruel Beauty,Rosamund Hodge,https://www.goodreads.com/book/show/15839984-cruel-beauty,Fantasy,Fiction,Drama,Humor
+"The Serpent's Tale (Mistress of the Art of Death, #2)",Ariana Franklin,https://www.goodreads.com/book/show/1232140.The_Serpent_s_Tale,Historical Fiction,Fantasy,Fiction,Science
+"Fullmetal Alchemist, Vol. 1 (Fullmetal Alchemist, #1)",Hiromu Arakawa,https://www.goodreads.com/book/show/870.Fullmetal_Alchemist_Vol_1,Manga,Philosophy,Fantasy,Science
+"Option B: Facing Adversity, Building Resilience, and Finding Joy","Adam Sandberg, Sheryl, Grant",https://www.goodreads.com/book/show/32938155-option-b,Nonfiction,Other,Science,Horror
+Anger: Wisdom for Cooling the Flames,Thich Nhat Hanh,https://www.goodreads.com/book/show/95734.Anger,Other,Fantasy,Other,Fiction
+"I Hope They Serve Beer in Hell (Tucker Max, #1)",Tucker Max,https://www.goodreads.com/book/show/9010.I_Hope_They_Serve_Beer_in_Hell,Nonfiction,Education,Fiction,Horror
+"Small Steps (Holes, #2)",Louis Sachar,https://www.goodreads.com/book/show/38703.Small_Steps,Young Adult,Fiction,Fantasy,Drama
+E.E. Cummings: Complete Poems 1904-1962,E.E. Cummings,https://www.goodreads.com/book/show/26596.E_E_Cummings,Poetry,Fantasy,Other,Fiction
+Cows,Matthew Stokoe,https://www.goodreads.com/book/show/815760.Cows,Horror,Psychology,Other,Fiction
+Honor's Splendour,Julie Garwood,https://www.goodreads.com/book/show/107774.Honor_s_Splendour,Historical Romance,Other,Fiction,Fantasy
+"Rebel of the Sands (Rebel of the Sands, #1)",Alwyn Hamilton,https://www.goodreads.com/book/show/24934065-rebel-of-the-sands,Fantasy,Crime,Mystery,Memoir
+Paralysis: Beating the Odds,Addison D'marko,https://www.goodreads.com/book/show/35228012-paralysis,Other,Psychology,Other,Fiction
+Mindfulness in Plain English,Henepola Gunaratana,https://www.goodreads.com/book/show/64369.Mindfulness_in_Plain_English,Nonfiction,Psychology,Other,Science
+"Ready Player One (Ready Player One, #1)",Ernest Cline,https://www.goodreads.com/book/show/20603758-ready-player-one,Science Fiction,Other,Science,Horror
+Living Dead Girl,Elizabeth Scott,https://www.goodreads.com/book/show/6413444-living-dead-girl,Young Adult,Health,Other,Writing
+The Last Mrs. Parrish,Liv Constantine,https://www.goodreads.com/book/show/34043643-the-last-mrs-parrish,Thriller,Drama,Fiction,Music
+"La resistencia (Memorias de Idhún, #1)",Laura Gallego,https://www.goodreads.com/book/show/1099262.La_resistencia,Fantasy,Other,Science,Fantasy
+The Unicorn Tree,Cynthia  Collins,https://www.goodreads.com/book/show/40362474-the-unicorn-tree,Young Adult,Fiction,Fantasy,Psychology
+Copper Sun,Sharon M. Draper,https://www.goodreads.com/book/show/90420.Copper_Sun,Historical Fiction,Fiction,Fantasy,Philosophy
+"Gone Tomorrow (Jack Reacher, #13)",Lee Child,https://www.goodreads.com/book/show/4494917-gone-tomorrow,Thriller,Science,Science Fiction,Fiction
+コンビニ人間 [Konbini ningen],Sayaka Murata,https://www.goodreads.com/book/show/31203000-konbini-ningen,Fiction,Psychology,Other,Fiction
+The Diviners,Margaret Laurence,https://www.goodreads.com/book/show/102661.The_Diviners,Fiction,Fiction,Other,Fantasy
+The Sun Down Motel,Simone St. James,https://www.goodreads.com/book/show/45885644-the-sun-down-motel,Mystery,Fantasy,Other,Fiction
+"Eeny Meeny (Helen Grace, #1)",M.J. Arlidge,https://www.goodreads.com/book/show/23398806-eeny-meeny,Thriller,Psychology,Other,Health
+The Longest Day,Cornelius Ryan,https://www.goodreads.com/book/show/161156.The_Longest_Day,History,Other,Fiction,History
+"Vampire Academy Collection (Vampire Academy, #1-3)",Richelle Mead,https://www.goodreads.com/book/show/6339989-vampire-academy-collection,Vampires,Fantasy,Dark,Romance
+"The Lady in Gold: The Extraordinary Tale of Gustav Klimt's Masterpiece, Portrait of Adele Bloch-Bauer",Anne-Marie  O'Connor,https://www.goodreads.com/book/show/13369549-the-lady-in-gold,Nonfiction,Art,Fiction,Fantasy
+"A Gathering of Shadows (Shades of Magic, #2)",V.E. Schwab,https://www.goodreads.com/book/show/20764879-a-gathering-of-shadows,Fantasy,Other,Drama,Fiction
+Life and Death in Shanghai,Nien Cheng,https://www.goodreads.com/book/show/537404.Life_and_Death_in_Shanghai,China,Other,Horror,Fiction
+Conscious Parenting: Mindful Living Course for Parents (AoL Mindfulness #5),Nataša Pantović,https://www.goodreads.com/book/show/25619537-conscious-parenting,Parenting,Other,Writing,LGBT
+The Forgotten Hours,Katrin Schumann,https://www.goodreads.com/book/show/41574593-the-forgotten-hours,Fiction,Other,Psychology,Fiction
+"The Confessor (Gabriel Allon, #3)",Daniel Silva,https://www.goodreads.com/book/show/93801.The_Confessor,Fiction,Dark,Other,Fiction
+The Memory of Running,Ron McLarty,https://www.goodreads.com/book/show/112147.The_Memory_of_Running,Fiction,Writing,Fiction,Other
+Einstein's Dreams,Alan Lightman,https://www.goodreads.com/book/show/14376.Einstein_s_Dreams,Fiction,Psychology,Science,Art
+Quarantina,Wayne Tatum,https://www.goodreads.com/book/show/56647898-quarantina,Contemporary,Other,Drama,Science
+Heart of a Warrior Angel,Lali A.  Love,https://www.goodreads.com/book/show/52207317-heart-of-a-warrior-angel,Fantasy,Thriller,Fiction,Science
+"Vampire Chronicles: Interview with the Vampire, The Vampire Lestat, The Queen of the Damned",Anne Rice,https://www.goodreads.com/book/show/43780.Vampire_Chronicles,Horror,Christian,Vampires,Fantasy
+Collected Ghost Stories,M.R. James,https://www.goodreads.com/book/show/650775.Collected_Ghost_Stories,Horror,Fantasy,Horror,Fiction
+"Good Me, Bad Me",Ali Land,https://www.goodreads.com/book/show/25365530-good-me-bad-me,Thriller,Mystery,Fantasy,Psychology
+The Counterfeiters,André Gide,https://www.goodreads.com/book/show/70105.The_Counterfeiters,Fiction,Fantasy,Philosophy,Fiction
+"Born Free: A Lioness of Two Worlds (Story of Elsa, #1)",Joy Adamson,https://www.goodreads.com/book/show/758153.Born_Free,Nonfiction,Animals,Other,Fiction
+"Many Waters (Time Quintet, #4)",Madeleine L'Engle,https://www.goodreads.com/book/show/151370.Many_Waters,Fantasy,Psychology,Fantasy,Other
+Walk Away with Me,Darby Davenport,https://www.goodreads.com/book/show/17208081-walk-away-with-me,Romance,Fiction,Science,Drama
+"The History of Sexuality, Volume 1: An Introduction",Michel Foucault,https://www.goodreads.com/book/show/1875.The_History_of_Sexuality_Volume_1,Philosophy,Science,Psychology,Other
+The Feeling Good Handbook,David D. Burns,https://www.goodreads.com/book/show/2222.The_Feeling_Good_Handbook,Self Help,Psychology,Art,Other
+The Endurance: Shackleton's Legendary Antarctic Expedition,Caroline Alexander,https://www.goodreads.com/book/show/537375.The_Endurance,History,Fiction,Science,Fantasy
+"Henry Huggins (Henry Huggins, #1)",Beverly Cleary,https://www.goodreads.com/book/show/568476.Henry_Huggins,Childrens,Other,Fiction,Psychology
+The Twelve Caesars,Suetonius,https://www.goodreads.com/book/show/29022.The_Twelve_Caesars,History,Other,Fantasy,Fiction
+Le Grand Meaulnes,Alain-Fournier,https://www.goodreads.com/book/show/794779.Le_Grand_Meaulnes,Fiction,Fantasy,Mystery,Romance
+"All That Remains (Kay Scarpetta, #3)",Patricia Cornwell,https://www.goodreads.com/book/show/232123.All_That_Remains,Mystery,Inspirational,Other,Fantasy
+The Rent Collector,Camron Wright,https://www.goodreads.com/book/show/13628812-the-rent-collector,Fiction,Fantasy,Other,Psychology
+Three Junes,Julia Glass,https://www.goodreads.com/book/show/227593.Three_Junes,Fiction,Fantasy,Fiction,Drama
+The Choice,Nicholas Sparks,https://www.goodreads.com/book/show/531350.The_Choice,Romance,Other,Psychology,Travel
+Are You My Mother?,P.D. Eastman,https://www.goodreads.com/book/show/197084.Are_You_My_Mother_,Childrens,Other,Fantasy,Horror
+An Episode of Sparrows,Rumer Godden,https://www.goodreads.com/book/show/5985.An_Episode_of_Sparrows,Fiction,Fantasy,Other,Fiction
+"The Teeth of the Tiger (Jack Ryan Jr, #1; Jack Ryan Universe, #12)",Tom Clancy,https://www.goodreads.com/book/show/19674.The_Teeth_of_the_Tiger,Fiction,Science,Other,Fiction
+Mind Over Mood: Change How You Feel By Changing the Way You Think,Dennis Greenberger,https://www.goodreads.com/book/show/108380.Mind_Over_Mood,Psychology,Fiction,Psychology,Other
+Playing the Enemy: Nelson Mandela and the Game That Made a Nation,John Carlin,https://www.goodreads.com/book/show/2964456-playing-the-enemy,Nonfiction,Other,Horror,History
+Song Yet Sung,James   McBride,https://www.goodreads.com/book/show/2051755.Song_Yet_Sung,Historical Fiction,Fantasy,Other,Fiction
+The Invisible Bridge,Julie Orringer,https://www.goodreads.com/book/show/7274337-the-invisible-bridge,Historical Fiction,Other,Psychology,Christian
+"The Assassin's Blade (Throne of Glass, #0.1-0.5)",Sarah J. Maas,https://www.goodreads.com/book/show/18243700-the-assassin-s-blade,Fantasy,Thriller,Fiction,Other
+"The Case-Book of Sherlock Holmes (Sherlock Holmes, #9)",Arthur Conan Doyle,https://www.goodreads.com/book/show/162823.The_Case_Book_of_Sherlock_Holmes,Classics,Horror,Contemporary,Science
+"The World of Winnie-the-Pooh (Winnie-the-Pooh, #1-2)",A.A. Milne,https://www.goodreads.com/book/show/99111.The_World_of_Winnie_the_Pooh,Classics,Other,Psychology,Horror
+"Body Double (Rizzoli & Isles, #4)",Tess Gerritsen,https://www.goodreads.com/book/show/32258.Body_Double,Mystery,Science,Crime,Fiction
+Herzog,Saul Bellow,https://www.goodreads.com/book/show/6551.Herzog,Fiction,Fantasy,Other,Philosophy
+One Thousand Gifts: A Dare to Live Fully Right Where You Are,Ann Voskamp,https://www.goodreads.com/book/show/8592946-one-thousand-gifts,Christian,Other,Contemporary,Fiction
+Bloodlands: Europe Between Hitler and Stalin,Timothy Snyder,https://www.goodreads.com/book/show/6572270-bloodlands,History,Science,Fiction,Poetry
+And Then it Rained: Lessons for Life,Megan Morrison,https://www.goodreads.com/book/show/12969948-and-then-it-rained,Memoir,Other,Fiction,Psychology
+I Shall Not Hate: A Gaza Doctor's Journey on the Road to Peace and Human Dignity,Izzeldin Abuelaish,https://www.goodreads.com/book/show/8550813-i-shall-not-hate,Nonfiction,Other,Horror,Dark
+The Antidote: Happiness for People Who Can't Stand Positive Thinking,Oliver Burkeman,https://www.goodreads.com/book/show/13721709-the-antidote,Nonfiction,Business,Fantasy,Drama
+We Should All Be Feminists,Chimamanda Ngozi Adichie,https://www.goodreads.com/book/show/23301805-we-should-all-be-feminists,Nonfiction,Horror,Health,Science
+"The Cruelest Month (Chief Inspector Armand Gamache, #3)",Louise Penny,https://www.goodreads.com/book/show/2277378.The_Cruelest_Month,Mystery,Fantasy,Psychology,Fiction
+"Murder Is Easy  (Superintendent Battle, #4)",Agatha Christie,https://www.goodreads.com/book/show/131374.Murder_Is_Easy,Mystery,Psychology,Other,Fiction
+"Knots and Crosses (Inspector Rebus, #1)",Ian Rankin,https://www.goodreads.com/book/show/634407.Knots_and_Crosses,Mystery,Other,Fiction,Mystery
+"The Hobbit, Part One",J.R.R. Tolkien,https://www.goodreads.com/book/show/17157681-the-hobbit-part-one,Fantasy,Writing,Fantasy,Horror
+The Master of Go,Yasunari Kawabata,https://www.goodreads.com/book/show/13752.The_Master_of_Go,Fiction,Other,Fiction,Fantasy
+Reading People: How Seeing the World through the Lens of Personality Changes Everything,Anne Bogel,https://www.goodreads.com/book/show/34713218-reading-people,Nonfiction,Fantasy,Other,Psychology
+A Child's Garden of Verses,Robert Louis Stevenson,https://www.goodreads.com/book/show/20413.A_Child_s_Garden_of_Verses,Poetry,Fantasy,Fiction,Horror
+Under the Volcano,Malcolm Lowry,https://www.goodreads.com/book/show/31072.Under_the_Volcano,Fiction,Other,Psychology,Drama
+Hidden Riches,Nora Roberts,https://www.goodreads.com/book/show/114128.Hidden_Riches,Romance,Fiction,Fantasy,Drama
+"A Fatal Grace (Chief Inspector Armand Gamache, #2)",Louise Penny,https://www.goodreads.com/book/show/352921.A_Fatal_Grace,Mystery,Other,Fiction,Science
+"The Secret History of the Pink Carnation (Pink Carnation, #1)",Lauren Willig,https://www.goodreads.com/book/show/84351.The_Secret_History_of_the_Pink_Carnation,Historical Fiction,Health,Other,Psychology
+Self Matters: Creating Your Life from the Inside Out,Phillip C. McGraw,https://www.goodreads.com/book/show/169487.Self_Matters,Self Help,Health,Fantasy,Science
+"Sundiver (The Uplift Saga, #1)",David Brin,https://www.goodreads.com/book/show/96472.Sundiver,Science Fiction,Science Fiction,Fiction,Psychology
+Drowning Ruth,Christina Schwarz,https://www.goodreads.com/book/show/5171.Drowning_Ruth,Fiction,Fantasy,Drama,Fiction
+Waylander (The Drenai Saga #3),David Gemmell,https://www.goodreads.com/book/show/568099.Waylander,Fantasy,Dark,Other,Fiction
+Ordinary Grace,William Kent Krueger,https://www.goodreads.com/book/show/15803059-ordinary-grace,Fiction,Other,Drama,Fiction
+Magnificent Obsession,Lloyd C. Douglas,https://www.goodreads.com/book/show/545936.Magnificent_Obsession,Fiction,Fantasy,Fiction,Psychology
+Diet for a Small Planet,Frances Moore Lappé,https://www.goodreads.com/book/show/199107.Diet_for_a_Small_Planet,Other,Science,Politics,Fantasy
+Pinocchio,Carlo Collodi,https://www.goodreads.com/book/show/180617.Pinocchio,Classics,Science Fiction,Romance,Fiction
+On Power and Ideology: The Managua Lectures,Noam Chomsky,https://www.goodreads.com/book/show/62717.On_Power_and_Ideology,Politics,Science Fiction,Science,Other
+"Making Waves (Lake Manawa Summers, #1)",Lorna Seilstad,https://www.goodreads.com/book/show/7685281-making-waves,Christian Fiction,Other,Fantasy,Fiction
+Barriers of the New World,Barbara Rayne,https://www.goodreads.com/book/show/15716344-barriers-of-the-new-world,Dystopia,Art,Fiction,Science
+"Progress (Progress, #1)",Amy Queau,https://www.goodreads.com/book/show/17567221-progress,Romance,Psychology,Contemporary,Science
+Sorcerer's Apprentice,Tahir Shah,https://www.goodreads.com/book/show/181255.Sorcerer_s_Apprentice,Nonfiction,Fiction,Other,Science
+I See You,Frantiska Oliver,https://www.goodreads.com/book/show/22841418-i-see-you,Paranormal,Horror,Fantasy,Psychology
+"Les Misérables - Volume 2 (Les Misérables, #2)",Victor Hugo,https://www.goodreads.com/book/show/841077.Les_Mis_rables_Volume_2,Classics,Mystery,Science,Other
+American Story: A Lifetime Search for Ordinary People Doing Extraordinary Things,Bob Dotson,https://www.goodreads.com/book/show/16101262-american-story,Nonfiction,Fantasy,Other,Science
+Cara's Twelve,Chantel Seabrook,https://www.goodreads.com/book/show/31815310-cara-s-twelve,Fantasy,Fiction,Fantasy,Philosophy
+Under The Rug: The Unforgettable Forgotten,L. Marie Williams,https://www.goodreads.com/book/show/35218197-under-the-rug,Dark,Fantasy,Other,Fiction
+"Horn-Horn (Horn-Horn, #1)",A.D.T. McLellan,https://www.goodreads.com/book/show/35427188-horn-horn,Fantasy,Horror,Other,Fantasy
+"Mythos: The Greek Myths Retold (Stephen Fry's Great Mythology, #1)",Stephen Fry,https://www.goodreads.com/book/show/35074096-mythos,Other,Contemporary,Fiction,Fantasy
+"Monogamy Book One. Lover (Monogamy, #1)",Victoria Sobolev,https://www.goodreads.com/book/show/50264415-monogamy-book-one-lover,Contemporary,Science,Contemporary,Health
+The City of Joy,Dominique Lapierre,https://www.goodreads.com/book/show/356525.The_City_of_Joy,Other,Other,Science,Art
+The Heart of Touqar - THT -  Epic - Vol 1,Eng.Sara Ahmad,https://www.goodreads.com/book/show/61605615-the-heart-of-touqar---tht---epic---vol-1,Manga,Fantasy,Other,Psychology
+Economics in One Lesson,Henry Hazlitt,https://www.goodreads.com/book/show/4784218-economics-in-one-lesson,Economics,Other,Health,Horror
+Nobody's Boy,Hector Malot,https://www.goodreads.com/book/show/1500209.Nobody_s_Boy,Classics,Fantasy,Science,Fiction
+"Sweet Oblivion (Sweet, #1)",Bailey Ardisone,https://www.goodreads.com/book/show/17673226-sweet-oblivion,Fantasy,Contemporary,Other,Horror
+My Prison Without Bars: The Journey of a Damaged Woman to Someplace Normal,Taylor Evan Fulks,https://www.goodreads.com/book/show/16109612-my-prison-without-bars,Nonfiction,Fiction,Psychology,Fantasy
+The Immortality Game,Ted Cross,https://www.goodreads.com/book/show/23548914-the-immortality-game,Science Fiction,Other,Psychology,Fiction
+"End of Days (Penryn & the End of Days, #3)",Susan Ee,https://www.goodreads.com/book/show/18500665-end-of-days,Fantasy,Other,Science,Fiction
+Resilience Road: Exploring Your Authentic Life Path,Beth Koritz,https://www.goodreads.com/book/show/45864776-resilience-road,Memoir,Health,Psychology,Horror
+Solitary: Unbroken by Four Decades in Solitary Confinement,Albert Woodfox,https://www.goodreads.com/book/show/40642337-solitary,Nonfiction,Other,Fiction,Science
+"Neophyte (The Wiccan Diaries, #2)",T.D. McMichael,https://www.goodreads.com/book/show/13564820-neophyte,Romance,Fantasy,Other,Drama
+Ways to Live Forever,Sally Nicholls,https://www.goodreads.com/book/show/2164318.Ways_to_Live_Forever,Young Adult,Other,Fantasy,Fiction
+The Invention of Christianity,Alexander Drake,https://www.goodreads.com/book/show/13643604-the-invention-of-christianity,Religion,Other,Fiction,History
+A Dry White Season,André Brink,https://www.goodreads.com/book/show/65249.A_Dry_White_Season,Other,Psychology,Fantasy,Other
+Flipping Numbers PT 1,Ernest Morris,https://www.goodreads.com/book/show/23591547-flipping-numbers-pt-1,Drama,Business,Psychology,Science
+Napoleon: A Life,Andrew Roberts,https://www.goodreads.com/book/show/20821092-napoleon,History,Other,Fiction,History
+"The Last Sun (The Tarot Sequence, #1)",K.D. Edwards,https://www.goodreads.com/book/show/36466732-the-last-sun,Fantasy,Fantasy,Fiction,Mystery
+"The Fourth Queen (The Empyrical Tales, #1)",Mark  Miller,https://www.goodreads.com/book/show/6338487-the-fourth-queen,Fantasy,Fiction,Fantasy,Science
+The Dwarf,Pär Lagerkvist,https://www.goodreads.com/book/show/214805.The_Dwarf,Fiction,Fantasy,Other,Drama
+Beyond Nostalgia,Tom Winton,https://www.goodreads.com/book/show/18271854-beyond-nostalgia,Romance,Other,Fiction,Inspirational
+"Inheritance (Wizards of Seattle, #1)",John O'Riley,https://www.goodreads.com/book/show/24062434-inheritance,Fantasy,Fantasy,Science,Fiction
+পথের পাঁচালী (অপুর পাঁচালী #1),Bibhutibhushan Bandyopadhyay,https://www.goodreads.com/book/show/8998592,Fiction,Fiction,Other,Fantasy
+The Three Questions,Jon J. Muth,https://www.goodreads.com/book/show/218152.The_Three_Questions,Picture Books,Psychology,Fantasy,Science
+"Orion: The Fight for Vox (Voxian, #2)",Ruth Watson-Morris,https://www.goodreads.com/book/show/16073179-orion,Fantasy,Other,Business,Psychology
+The Warrior,Joyce Swann,https://www.goodreads.com/book/show/18897329-the-warrior,Christian Fiction,Other,Psychology,Science
+Shades of Blue,Karen Kingsbury,https://www.goodreads.com/book/show/6383937-shades-of-blue,Christian Fiction,Fiction,Fantasy,Drama
+"El amor, las mujeres y la vida",Mario Benedetti,https://www.goodreads.com/book/show/53397.El_amor_las_mujeres_y_la_vida,Poetry,Other,Fantasy,Psychology
+"Targeted for Murder (Wilderness, Inc, #1)",Elizabeth Goddard,https://www.goodreads.com/book/show/29502781-targeted-for-murder,Other,Other,Fiction,Psychology
+"Hungerspelen (The Hunger Games, #1)",Suzanne Collins,https://www.goodreads.com/book/show/13616052-hungerspelen,Young Adult,Fantasy,Drama,Science
+The School for Scandal,Richard Brinsley Sheridan,https://www.goodreads.com/book/show/387562.The_School_for_Scandal,Plays,Fantasy,Psychology,Other
+"The Wiccan Diaries (The Wiccan Diaries, #1)",T.D. McMichael,https://www.goodreads.com/book/show/12126366-the-wiccan-diaries,Young Adult,Fantasy,Fiction,Drama
+الأسود يليق بك,Ahlam Mosteghanemi,https://www.goodreads.com/book/show/16081961,Novels,LGBT,Inspirational,Fiction
+"Edenbrooke (Edenbrooke, #1)",Julianne Donaldson,https://www.goodreads.com/book/show/12820360-edenbrooke,Romance,Fiction,LGBT,Fantasy
+Liberty,Kim Iverson Headlee,https://www.goodreads.com/book/show/23636999-liberty,Historical Fiction,Other,Philosophy,Contemporary
+Give It Back,Danielle Esplin,https://www.goodreads.com/book/show/28091259-give-it-back,Thriller,Fiction,Horror,Science
+"Seraphina (Seraphina, #1)",Rachel Hartman,https://www.goodreads.com/book/show/19549841-seraphina,Fantasy,Other,Fiction,Art
+"We Hunt the Flame (Sands of Arawiya, #1)",Hafsah Faizal,https://www.goodreads.com/book/show/36492488-we-hunt-the-flame,Fantasy,Other,Psychology,Science
+"The Evening and the Morning (Kingsbridge, #0)",Ken Follett,https://www.goodreads.com/book/show/49239093-the-evening-and-the-morning,Historical Fiction,Fantasy,Drama,History
+"Starters (Starters, #1)",Lissa Price,https://www.goodreads.com/book/show/11861062-starters,Young Adult,Fiction,Health,Fantasy
+Knight of Flame,Scott Eder,https://www.goodreads.com/book/show/18522468-knight-of-flame,Fantasy,Fantasy,Fiction,Thriller
+Things a Little Bird Told Me: Confessions of the Creative Mind,Biz Stone,https://www.goodreads.com/book/show/18296144-things-a-little-bird-told-me,Nonfiction,Business,Other,Education
+The Magic of Reality: How We Know What's Really True,Richard Dawkins,https://www.goodreads.com/book/show/11256979-the-magic-of-reality,Science,Science,Fantasy,Mystery
+30 Pieces of Gold: Self Growth - How to use Inspirational Quotes Effectively.,Ron Millicent,https://www.goodreads.com/book/show/27467291-30-pieces-of-gold,Novels,Inspirational,Fantasy,Fiction
+The Translation of the Meanings of Summarized Sahih Al-Bukhari: Arabic-English,Muhammad M. Khan,https://www.goodreads.com/book/show/766203.The_Translation_of_the_Meanings_of_Summarized_Sahih_Al_Bukhari,Islam,Other,Science,Business
+"The Druid of Shannara (Heritage of Shannara, #2)",Terry Brooks,https://www.goodreads.com/book/show/772961.The_Druid_of_Shannara,Fantasy,Dark,Fantasy,Fiction
+Sam Walton: Made In America,Sam Walton,https://www.goodreads.com/book/show/10631.Sam_Walton,Business,Fiction,Fantasy,Drama
+"A Time to Reap (The Legend of Carter Gabel, #1)",Jonas     Lee,https://www.goodreads.com/book/show/22819890-a-time-to-reap,Science Fiction,Psychology,Other,Fiction
+"Tai-Pan (Asian Saga, #2)",James Clavell,https://www.goodreads.com/book/show/42933.Tai_Pan,Historical Fiction,Fantasy,Psychology,Other
+"Zero Day (John Puller, #1)",David Baldacci,https://www.goodreads.com/book/show/11007587-zero-day,Thriller,Psychology,Other,Business
+Heart Bones,Colleen Hoover,https://www.goodreads.com/book/show/51007311-heart-bones,Romance,Thriller,Fiction,Fantasy
+The Moon's a Balloon,David  Niven,https://www.goodreads.com/book/show/57778.The_Moon_s_a_Balloon,Biography,Fantasy,Other,Fiction
+The Foundation Pit,Andrei Platonov,https://www.goodreads.com/book/show/715995.The_Foundation_Pit,Fiction,Other,Fiction,Science
+Asleep with One Eye Open,Dale S. Ailes,https://www.goodreads.com/book/show/18337719-asleep-with-one-eye-open,Other,Fiction,Science,Other
+"Still Me (Me Before You, #3)",Jojo Moyes,https://www.goodreads.com/book/show/41839602-still-me,Romance,Science,Fiction,Art
+"First Test (Protector of the Small, #1)",Tamora Pierce,https://www.goodreads.com/book/show/153784.First_Test,Fantasy,Other,Dark,Fiction
+"They Shoot Horses, Don't They?",Horace McCoy,https://www.goodreads.com/book/show/152052.They_Shoot_Horses_Don_t_They_,Fiction,Psychology,Science,Fiction
+"Egipcjanin Sinuhe, tom 1",Mika Waltari,https://www.goodreads.com/book/show/8015389-egipcjanin-sinuhe-tom-1,Historical Fiction,Other,Fiction,New Adult
+"Because of Mr. Terupt (Mr. Terupt, #1)",Rob Buyea,https://www.goodreads.com/book/show/7783920-because-of-mr-terupt,Other,Science,Fiction,Science Fiction
+"From The Falls (The Falls Trilogy, #2)",Heather  Renee,https://www.goodreads.com/book/show/35396707-from-the-falls,Fantasy,Psychology,Fantasy,Fiction
+"Ancillary Sword (Imperial Radch, #2)",Ann Leckie,https://www.goodreads.com/book/show/20706284-ancillary-sword,Science Fiction,Other,Science Fiction,Business
+Daily Rituals: How Artists Work,Mason Currey,https://www.goodreads.com/book/show/15799151-daily-rituals,Nonfiction,Writing,Science,Mystery
+Heavy Duty People (Brethren Trilogy #1),Iain Parke,https://www.goodreads.com/book/show/13818476-heavy-duty-people,Thriller,Business,Psychology,Dark
+Thirteen,Richard K. Morgan,https://www.goodreads.com/book/show/40448.Thirteen,Science Fiction,Other,Science Fiction,Psychology
+The Danish Girl,David Ebershoff,https://www.goodreads.com/book/show/27864391-the-danish-girl,Historical Fiction,Fantasy,Other,Inspirational
+"Dead in the Family (Sookie Stackhouse, #10)",Charlaine Harris,https://www.goodreads.com/book/show/7091488-dead-in-the-family,Fantasy,Fiction,Fantasy,Drama
+Täällä Pohjantähden alla 1–3,Väinö Linna,https://www.goodreads.com/book/show/1229089.T_ll_Pohjant_hden_alla_1_3,Classics,Psychology,Other,History
+Hurt Go Happy,Ginny Rorby,https://www.goodreads.com/book/show/196560.Hurt_Go_Happy,Young Adult,Psychology,Other,Drama
+Engleby,Sebastian Faulks,https://www.goodreads.com/book/show/956719.Engleby,Fiction,Other,Inspirational,Contemporary
+All the Truth That's in Me,Julie Berry,https://www.goodreads.com/book/show/17297487-all-the-truth-that-s-in-me,Young Adult,Fantasy,Fiction,Psychology
+"Dear Leader: Poet, Spy, Escapee - A Look Inside North Korea",Jang Jin-sung,https://www.goodreads.com/book/show/20736640-dear-leader,Nonfiction,Inspirational,Other,Fantasy
+Kissed By The Krampus (Monster in my Bed #1),L. Eveland,https://www.goodreads.com/book/show/63402957-kissed-by-the-krampus,M M Romance,Fiction,Philosophy,LGBT
+If Nobody Speaks Of Remarkable Things,Jon McGregor,https://www.goodreads.com/book/show/103345.If_Nobody_Speaks_Of_Remarkable_Things,Fiction,Inspirational,History,Fiction
+Lendas e Narrativas,Alexandre Herculano,https://www.goodreads.com/book/show/7697032-lendas-e-narrativas,Other,Fantasy,Romance,Fiction
+"Ship of Magic (Liveship Traders, #1)",Robin Hobb,https://www.goodreads.com/book/show/45100.Ship_of_Magic,Fantasy,Other,Psychology,Horror
+The Divinity Bureau,Tessa Clare,https://www.goodreads.com/book/show/36593678-the-divinity-bureau,Dystopia,Other,Fiction,Psychology
+The Pale Blue Eye,Louis Bayard,https://www.goodreads.com/book/show/110076.The_Pale_Blue_Eye,Historical Fiction,Horror,Fiction,Fantasy
+The Book of Dragons,E. Nesbit,https://www.goodreads.com/book/show/97087.The_Book_of_Dragons,Fantasy,Fantasy,Psychology,Science
+"Brookhaven (Web of Fate, #1)",J.C. Eggleton,https://www.goodreads.com/book/show/15982689-brookhaven,Dystopia,Other,Psychology,LGBT
+Internal  Conflict,E.A. Stripling,https://www.goodreads.com/book/show/23728241-internal-conflict,Contemporary,Fiction,Psychology,Other
+"In Good Faith (Joe Dillard, #2)",Scott Pratt,https://www.goodreads.com/book/show/16124802-in-good-faith,Mystery,Christian,Contemporary,Psychology
+Fifty-one Shades: A Parody,Andrew Shaffer,https://www.goodreads.com/book/show/13548945-fifty-one-shades,Humor,Fantasy,Fiction,Other
+"UNSUB (UNSUB, #1)",Meg Gardiner,https://www.goodreads.com/book/show/32811580-unsub,Thriller,Thriller,Science Fiction,Fantasy
+Young Men and Fire,Norman Maclean,https://www.goodreads.com/book/show/30044.Young_Men_and_Fire,Nonfiction,Other,Fiction,Psychology
+My Name Is Memory,Ann Brashares,https://www.goodreads.com/book/show/7135858-my-name-is-memory,Romance,Fiction,Other,Humor
+Sunan An-Nasa'i,أحمد بن شعيب النسائي,https://www.goodreads.com/book/show/18396043-sunan-an-nasa-i,Religion,Business,Psychology,Science
+"The Road to Avalon (Dark Ages of Britain, #1)",Mary Jo Putney,https://www.goodreads.com/book/show/692969.The_Road_to_Avalon,Historical Fiction,Thriller,Fantasy,Art
+"Red: The Heroic Rescue (The Circle, #2)",Ted Dekker,https://www.goodreads.com/book/show/456028.Red,Fantasy,Thriller,Other,Psychology
+"Ghost (Track, #1)",Jason Reynolds,https://www.goodreads.com/book/show/28954126-ghost,Middle Grade,Psychology,Other,Fiction
+Socialism: Utopian and Scientific,Friedrich Engels,https://www.goodreads.com/book/show/188897.Socialism,Politics,Science,Fiction,Science Fiction
+Fear and Misery of the Third Reich,Bertolt Brecht,https://www.goodreads.com/book/show/47853.Fear_and_Misery_of_the_Third_Reich,Plays,Psychology,Business,Fantasy
+"Fables, Vol. 1: Legends in Exile (Fables, #1)",Bill Willingham,https://www.goodreads.com/book/show/21326.Fables_Vol_1,Graphic Novels,Fantasy,Fiction,Science
+The Only Investment Guide You'll Ever Need,Andrew Tobias,https://www.goodreads.com/book/show/110672.The_Only_Investment_Guide_You_ll_Ever_Need,Finance,Finance,Fiction,Education
+Twenty-Five Years Ago Today,Stacy Juba,https://www.goodreads.com/book/show/6621424-twenty-five-years-ago-today,Mystery,Fantasy,Psychology,Other
+My Sister Jodie,Jacqueline Wilson,https://www.goodreads.com/book/show/2036659.My_Sister_Jodie,Childrens,Fiction,Philosophy,Horror
+"Stalk Me (The Keatyn Chronicles, #1)",Jillian Dodd,https://www.goodreads.com/book/show/13557124-stalk-me,Young Adult,History,Fantasy,Psychology
+"The Ghost Road (Regeneration, #3)",Pat Barker,https://www.goodreads.com/book/show/151926.The_Ghost_Road,Fiction,Horror,Other,Science
+"Kisscut (Grant County, #2)",Karin Slaughter,https://www.goodreads.com/book/show/21719.Kisscut,Mystery,Fiction,Fantasy,Horror
+"The Day of the Scorpion (The Raj Quartet, #2)",Paul Scott,https://www.goodreads.com/book/show/1000718.The_Day_of_the_Scorpion,Historical Fiction,Other,Psychology,Fiction
+Armor,John Steakley,https://www.goodreads.com/book/show/102327.Armor,Science Fiction,Horror,Other,Fiction
+Rainbirds,Clarissa Goenawan,https://www.goodreads.com/book/show/33026565-rainbirds,Fiction,Humor,Horror,Fiction
+NO is not enough - defeating the new shock politics,Naomi Klein,https://www.goodreads.com/book/show/35517848-no-is-not-enough---defeating-the-new-shock-politics,Nonfiction,Fiction,Other,History
+Competing Against Luck,Clayton M. Christensen,https://www.goodreads.com/book/show/28820024-competing-against-luck,Business,Horror,Fiction,Business
+"Goddess of Spring (Goddess Summoning, #2)",P.C. Cast,https://www.goodreads.com/book/show/30194.Goddess_of_Spring,Romance,Other,Fiction,Psychology
+മയ്യഴിപ്പുഴയുടെ തീരങ്ങളിൽ | Mayyazhippuzhayude Theerangalil,M. Mukundan,https://www.goodreads.com/book/show/8845183-mayyazhippuzhayude-theerangalil,Fiction,Psychology,Fiction,Other
+Elmer Gantry,Sinclair Lewis,https://www.goodreads.com/book/show/11378.Elmer_Gantry,Fiction,Psychology,Other,History
+"The Lady's Guide to Petticoats and Piracy (Montague Siblings, #2)",Mackenzi Lee,https://www.goodreads.com/book/show/37880094-the-lady-s-guide-to-petticoats-and-piracy,Historical Fiction,Plays,Science,Contemporary
+Palace Walk / Palace of Desire / Sugar Street (The Cairo Trilogy #1-3),Naguib Mahfouz,https://www.goodreads.com/book/show/5488.Palace_Walk_Palace_of_Desire_Sugar_Street,Fiction,Fantasy,Romance,LGBT
+Croquetas y wasaps,Begoña Oro,https://www.goodreads.com/book/show/17842792-croquetas-y-wasaps,Contemporary,Psychology,Fiction,Fantasy
+"Neanderthal Seeks Human (Knitting in the City, #1)",Penny Reid,https://www.goodreads.com/book/show/17673307-neanderthal-seeks-human,Romance,Business,Other,Fiction
+The Starchild Compact,Robert G. Williscroft,https://www.goodreads.com/book/show/30274490-the-starchild-compact,Science Fiction,Fantasy,Other,Science
+The Country Bunny and the Little Gold Shoes,DuBose Heyward,https://www.goodreads.com/book/show/532752.The_Country_Bunny_and_the_Little_Gold_Shoes,Picture Books,Other,Business,Science
+Oscar and Lucinda,Peter Carey,https://www.goodreads.com/book/show/316496.Oscar_and_Lucinda,Fiction,Other,Psychology,Fantasy
+"The Red Knight (The Traitor Son Cycle, #1)",Miles  Cameron,https://www.goodreads.com/book/show/13616278-the-red-knight,Fantasy,Fantasy,Other,Horror
+The Bone Clocks,David Mitchell,https://www.goodreads.com/book/show/20819685-the-bone-clocks,Fiction,Other,Writing,Fiction
+Guernica,Dave Boling,https://www.goodreads.com/book/show/3105537-guernica,Historical Fiction,Art,Science,Fiction
+"Devil in a Blue Dress (Easy Rawlins, #1)",Walter Mosley,https://www.goodreads.com/book/show/37100.Devil_in_a_Blue_Dress,Mystery,Other,Dark,Fiction
+Disabling Professions,Ivan Illich,https://www.goodreads.com/book/show/253077.Disabling_Professions,Nonfiction,Psychology,Other,Science
+"End of Watch (Bill Hodges Trilogy, #3)",Stephen King,https://www.goodreads.com/book/show/25526965-end-of-watch,Horror,Fantasy,Horror,Science Fiction
+The Last Report on the Miracles at Little No Horse,Louise Erdrich,https://www.goodreads.com/book/show/63837.The_Last_Report_on_the_Miracles_at_Little_No_Horse,Fiction,Other,Fantasy,Fiction
+"Princess of the Midnight Ball (The Princesses of Westfalin Trilogy, #1)",Jessica Day George,https://www.goodreads.com/book/show/3697927-princess-of-the-midnight-ball,Fantasy,Other,Fantasy,Psychology
+"My Life as a White Trash Zombie (White Trash Zombie, #1)",Diana Rowland,https://www.goodreads.com/book/show/9640626-my-life-as-a-white-trash-zombie,Zombies,Thriller,Fantasy,Fiction
+The Unconsoled,Kazuo Ishiguro,https://www.goodreads.com/book/show/40117.The_Unconsoled,Fiction,Other,Fiction,Psychology
+Platform,Michel Houellebecq,https://www.goodreads.com/book/show/88514.Platform,Fiction,Psychology,Fantasy,Fiction
+Lincoln's Dreams,Connie Willis,https://www.goodreads.com/book/show/24980.Lincoln_s_Dreams,Science Fiction,Other,Fiction,Science
+The Ultimate Religion,Gillian Dance,https://www.goodreads.com/book/show/45999008-the-ultimate-religion,Fiction,Fantasy,Drama,Horror
+Skin in the Game: The Hidden Asymmetries in Daily Life,Nassim Nicholas Taleb,https://www.goodreads.com/book/show/36064445-skin-in-the-game,Nonfiction,Fantasy,Fiction,Science Fiction
+A Proper Pursuit,Lynn Austin,https://www.goodreads.com/book/show/1793400.A_Proper_Pursuit,Christian Fiction,Fantasy,Fiction,Science
+"Black Order (Sigma Force, #3)",James Rollins,https://www.goodreads.com/book/show/294042.Black_Order,Thriller,Drama,Fiction,Fantasy
+"Raising Steam (Discworld, #40)",Terry Pratchett,https://www.goodreads.com/book/show/18361450-raising-steam,Fantasy,Other,Fiction,History
+Kiss Me Like a Stranger: My Search for Love and Art,Gene Wilder,https://www.goodreads.com/book/show/10126.Kiss_Me_Like_a_Stranger,Biography,Other,Psychology,Philosophy
+And Still I Rise,Maya Angelou,https://www.goodreads.com/book/show/13211.And_Still_I_Rise,Poetry,Fantasy,Other,Psychology
+Beneath a Marble Sky,John Shors,https://www.goodreads.com/book/show/94672.Beneath_a_Marble_Sky,Historical Fiction,Fantasy,Other,Fiction
+രണ്ടാമൂഴം | Randamoozham,M.T. Vasudevan Nair,https://www.goodreads.com/book/show/2757012-randamoozham,Fiction,Science,Art,Fantasy
+"Ready Player One (Ready Player One, #1)",Ernest Cline,https://www.goodreads.com/book/show/12600138-ready-player-one,Science Fiction,Fantasy,Psychology,Fiction
+"The Last Mile (Amos Decker, #2)",David Baldacci,https://www.goodreads.com/book/show/26245853-the-last-mile,Mystery,Other,Fiction,Fantasy
+"Anybody Out There? (Walsh Family, #4)",Marian Keyes,https://www.goodreads.com/book/show/165030.Anybody_Out_There_,Chick Lit,Fantasy,Psychology,Horror
+Living Dead Girl,Elizabeth Scott,https://www.goodreads.com/book/show/2954411-living-dead-girl,Young Adult,Fiction,Fantasy,Other
+Jacques the Fatalist,Denis Diderot,https://www.goodreads.com/book/show/18212.Jacques_the_Fatalist,Classics,Fantasy,Fiction,Science
+Reform or Revolution,Rosa Luxemburg,https://www.goodreads.com/book/show/213519.Reform_or_Revolution,Politics,Psychology,Other,History
+Silent Victim,Caroline Mitchell,https://www.goodreads.com/book/show/35389818-silent-victim,Thriller,Fiction,Psychology,Other
+"Ice Station (Shane Schofield, #1)",Matthew Reilly,https://www.goodreads.com/book/show/144790.Ice_Station,Thriller,Fantasy,LGBT,Psychology
+I Wrote This For You (I Wrote This For You #4),pleasefindthis,https://www.goodreads.com/book/show/13105527-i-wrote-this-for-you,Poetry,Science,Other,History
+Walt Disney's Dumbo (A Little Golden Book),Walt Disney Company,https://www.goodreads.com/book/show/1298205.Walt_Disney_s_Dumbo,Childrens,Other,Fantasy,Fiction
+"White Rose, Black Forest",Eoin Dempsey,https://www.goodreads.com/book/show/35889209-white-rose-black-forest,Historical Fiction,Other,Fiction,Humor
+Exhalation,Ted Chiang,https://www.goodreads.com/book/show/41160292-exhalation,Short Stories,Psychology,Other,Fantasy
+"Persuasion (The Heirs of Watson Island, #2)",Martina Boone,https://www.goodreads.com/book/show/23450710-persuasion,Young Adult,Other,Science,Horror
+"Fences (The Century Cycle, #6)",August Wilson,https://www.goodreads.com/book/show/539282.Fences,Plays,Fantasy,Fiction,Drama
+Merchants of Doubt: How a Handful of Scientists Obscured the Truth on Issues from Tobacco Smoke to Global Warming,Naomi Oreskes,https://www.goodreads.com/book/show/7799004-merchants-of-doubt,Science,Science,History,Fiction
+Freedom Road,Howard Fast,https://www.goodreads.com/book/show/151082.Freedom_Road,Fiction,Psychology,Other,Fiction
+"The Goblin Emperor (The Goblin Emperor, #1)",Katherine Addison,https://www.goodreads.com/book/show/17910048-the-goblin-emperor,Fantasy,Other,Horror,Fiction
+"Angelfire (Angelfire, #1)",Courtney Allison Moulton,https://www.goodreads.com/book/show/7285498-angelfire,Young Adult,Other,Fiction,Fantasy
+"Who Could That Be at This Hour? (All the Wrong Questions, #1)",Lemony Snicket,https://www.goodreads.com/book/show/13477819-who-could-that-be-at-this-hour,Mystery,Other,Art,Business
+Going Too Far,Jennifer Echols,https://www.goodreads.com/book/show/4570679-going-too-far,Young Adult,Other,Psychology,Fiction
+The Testament of Vida Tremayne,Sarah Vincent,https://www.goodreads.com/book/show/23583770-the-testament-of-vida-tremayne,Fiction,Thriller,Drama,Other
+"The Murder on the Links (Hercule Poirot, #2)",Agatha Christie,https://www.goodreads.com/book/show/51132354-the-murder-on-the-links,Mystery,Art,Contemporary,Science
+"Yellow Crocus (Freedman/Johnson, #1)",Laila Ibrahim,https://www.goodreads.com/book/show/22319275-yellow-crocus,Historical Fiction,Psychology,Fiction,Science
+"The Fold (Threshold, #2)",Peter Clines,https://www.goodreads.com/book/show/23164927-the-fold,Science Fiction,Science Fiction,Fantasy,Mystery
+Caligula,Albert Camus,https://www.goodreads.com/book/show/15698.Caligula,Plays,Other,Fiction,Science
+"1st Semester (White Knight Dom Academy, #2)",Lucian Bane,https://www.goodreads.com/book/show/25026169-1st-semester,BDSM,Dark,Science,Drama
+బారిష్టర్ పార్వతీశం [Barrister Parvateesam],Mokkapati Narasimha Sastry,https://www.goodreads.com/book/show/12411292-barrister-parvateesam,Other,Fantasy,Other,Science
+Roommate of Fire,Aiden Bates,https://www.goodreads.com/book/show/25436001-roommate-of-fire,M M Romance,Psychology,Other,Fiction
+No Excuses!: The Power of Self-Discipline,Perseus,https://www.goodreads.com/book/show/8112865-no-excuses,Self Help,Other,Humor,Fiction
+The Lost Dogs: Michael Vick's Dogs and Their Tale of Rescue and Redemption,Jim Gorant,https://www.goodreads.com/book/show/7816264-the-lost-dogs,Nonfiction,Humor,Horror,Fiction
+El corazón helado,Almudena Grandes,https://www.goodreads.com/book/show/1310812.El_coraz_n_helado,Fiction,Fantasy,Drama,Horror
+"The DevOps Handbook: How to Create World-Class Agility, Reliability, and Security in Technology Organizations",John Allspaw,https://www.goodreads.com/book/show/26083308-the-devops-handbook,Other,Fiction,Other,Education
+Between Two Worlds: Escape from Tyranny: Growing Up in the Shadow of Saddam,Zainab Salbi,https://www.goodreads.com/book/show/426973.Between_Two_Worlds,Nonfiction,Other,Science,Science Fiction
+"Among the Free (Shadow Children, #7)",Margaret Peterson Haddix,https://www.goodreads.com/book/show/303455.Among_the_Free,Dystopia,Fantasy,Psychology,Science
+Drawdown: The Most Comprehensive Plan Ever Proposed to Reverse Global Warming,Paul Hawken,https://www.goodreads.com/book/show/31624481-drawdown,Nonfiction,Fantasy,Health,Other
+Physics and Philosophy: The Revolution in Modern Science,Werner Heisenberg,https://www.goodreads.com/book/show/111185.Physics_and_Philosophy,Philosophy,Psychology,Science,Other
+Tau Zero,Poul Anderson,https://www.goodreads.com/book/show/240617.Tau_Zero,Science Fiction,Other,Science,Fiction
+Peer Gynt,Henrik Ibsen,https://www.goodreads.com/book/show/279221.Peer_Gynt,Plays,Other,Fiction,Fantasy
+Jessica,Bryce Courtenay,https://www.goodreads.com/book/show/2339.Jessica,Fiction,Horror,Fiction,Fantasy
+The Ritual Bath (Peter Decker/Rina Lazarus #1),Faye Kellerman,https://www.goodreads.com/book/show/104106.The_Ritual_Bath,Mystery,Fantasy,Psychology,Fiction
+Bridge Builders: How Superb Communicators Get What They Want in Business and in Life,Maria Keckler,https://www.goodreads.com/book/show/25373616-bridge-builders,Business,Other,Business,Science
+The War of the Flowers,Tad Williams,https://www.goodreads.com/book/show/28692.The_War_of_the_Flowers,Fantasy,Fantasy,Other,Fiction
+The Third Chimpanzee: The Evolution and Future of the Human Animal,Jared Diamond,https://www.goodreads.com/book/show/49234.The_Third_Chimpanzee,Science,Other,Science,Fantasy
+"Mind's Eye (Inspector Van Veeteren, #1)",Håkan Nesser,https://www.goodreads.com/book/show/20193924-mind-s-eye,Mystery,Other,Business,Fantasy
+The Invitation,Oriah Mountain Dreamer,https://www.goodreads.com/book/show/618944.The_Invitation,Nonfiction,Other,Writing,Fiction
+"God, Freedom, and Evil",Alvin Plantinga,https://www.goodreads.com/book/show/496895.God_Freedom_and_Evil,Philosophy,Business,Other,Science
+"Wieża Jaskółki (Saga o Wiedźminie, #4)",Andrzej Sapkowski,https://www.goodreads.com/book/show/68455.Wie_a_Jask_ki,Fantasy,Contemporary,Horror,Christian
+Small Sacrifices,Ann Rule,https://www.goodreads.com/book/show/231585.Small_Sacrifices,True Crime,Other,Art,Fiction
+"Notorious Nineteen (Stephanie Plum, #19)",Janet Evanovich,https://www.goodreads.com/book/show/14740588-notorious-nineteen,Mystery,Science,Fiction,Writing
+Handbook to Higher Consciousness,Ken Keyes Jr.,https://www.goodreads.com/book/show/588443.Handbook_to_Higher_Consciousness,Spirituality,Science,Other,Fiction
+The Book of Revelation,Rupert Thomson,https://www.goodreads.com/book/show/290037.The_Book_of_Revelation,Fiction,Other,Fiction,Psychology
+A Night to Remember,Walter Lord,https://www.goodreads.com/book/show/61834.A_Night_to_Remember,History,Fantasy,Dark,Fiction
+A Stranger in the House,Shari Lapena,https://www.goodreads.com/book/show/33984056-a-stranger-in-the-house,Thriller,Fiction,Mystery,Psychology
+My Sergei: A Love Story,Ekaterina Gordeeva,https://www.goodreads.com/book/show/225981.My_Sergei,Nonfiction,Psychology,Memoir,Parenting
+The President Is Missing,Bill Clinton,https://www.goodreads.com/book/show/35097255-the-president-is-missing,Fiction,Thriller,Fiction,Fantasy
+"First Term at Malory Towers (Malory Towers, #1)",Enid Blyton,https://www.goodreads.com/book/show/190344.First_Term_at_Malory_Towers,Childrens,History,Fantasy,Other
+Wild Lives: Leading Conservationists on the Animals and the Planet They Love,Lori  Robinson,https://www.goodreads.com/book/show/31213265-wild-lives,Nonfiction,Science,Fantasy,Health
+Autobiography of Red,Anne Carson,https://www.goodreads.com/book/show/61049.Autobiography_of_Red,Poetry,Thriller,Psychology,Other
+Six Degrees: Our Future on a Hotter Planet,Mark Lynas,https://www.goodreads.com/book/show/2980142-six-degrees,Nonfiction,Science Fiction,Art,Inspirational
+The Time Machine / The Invisible Man,H.G. Wells,https://www.goodreads.com/book/show/17136.The_Time_Machine_The_Invisible_Man,Classics,Science,Biography,Contemporary
+"N or M? (Tommy & Tuppence Mysteries, #3)",Agatha Christie,https://www.goodreads.com/book/show/102313.N_or_M_,Mystery,Fiction,Other,Art
+Black Heart Blue,Louisa  Reid,https://www.goodreads.com/book/show/13575642-black-heart-blue,Young Adult,Psychology,Fiction,Fantasy
+George,Alex  Gino,https://www.goodreads.com/book/show/40948486-george,LGBT,Psychology,Science,Other
+Dream Man,Linda Howard,https://www.goodreads.com/book/show/72623.Dream_Man,Romance,Psychology,Fiction,Fantasy
+The Little Friend,Donna Tartt,https://www.goodreads.com/book/show/775346.The_Little_Friend,Fiction,Other,History,Fiction
+Under Milk Wood,Dylan Thomas,https://www.goodreads.com/book/show/763508.Under_Milk_Wood,Poetry,Art,Science,History
+An Object of Beauty,Steve Martin,https://www.goodreads.com/book/show/7907803-an-object-of-beauty,Fiction,Fantasy,Other,Art
+Lean Analytics: Use Data to Build a Better Startup Faster,Alistair Croll,https://www.goodreads.com/book/show/16033602-lean-analytics,Business,Other,Business,Writing
+ZEALOT: The Life and Times of Jesus of Nazareth,Reza Aslan,https://www.goodreads.com/book/show/17568801-zealot,History,Inspirational,Other,Fantasy
+Iron John: A Book About Men,Robert Bly,https://www.goodreads.com/book/show/122600.Iron_John,Psychology,Other,Fantasy,Inspirational
+A Lion Called Christian: The True Story of the Remarkable Bond Between Two Friends and a Lion,Anthony Bourke,https://www.goodreads.com/book/show/6113349-a-lion-called-christian,Nonfiction,Inspirational,Other,Fantasy
+The Greatest Generation,Tom Brokaw,https://www.goodreads.com/book/show/32987.The_Greatest_Generation,History,Fiction,Writing,Science
+Headhunters,Jo Nesbø,https://www.goodreads.com/book/show/11777020-headhunters,Crime,Psychology,Fantasy,Fiction
+Enjoy Your Life,محمد عبد الرحمن العريفي,https://www.goodreads.com/book/show/18469173-enjoy-your-life,Religion,Other,Inspirational,Psychology
+Orchard of Dust,Brian Edward Bahr,https://www.goodreads.com/book/show/13420788-orchard-of-dust,Historical Fiction,Fantasy,Drama,Fiction
+"The Black Company (The Chronicles of the Black Company, #1)",Glen Cook,https://www.goodreads.com/book/show/140671.The_Black_Company,Fantasy,Fantasy,Other,Science
+Linnea in Monet's Garden,Christina Björk,https://www.goodreads.com/book/show/188798.Linnea_in_Monet_s_Garden,Art,Fantasy,Science,Science Fiction
+"Well-Schooled in Murder (Inspector Lynley, #3)",Elizabeth  George,https://www.goodreads.com/book/show/394228.Well_Schooled_in_Murder,Mystery,Fiction,Psychology,Science
+The Go-Giver: A Little Story About a Powerful Business Idea,Bob Burg,https://www.goodreads.com/book/show/1873060.The_Go_Giver,Business,Other,Art,Humor
+Osho Zen Tarot,Osho,https://www.goodreads.com/book/show/4289305-osho-zen-tarot,Other,Other,Contemporary,Writing
+Coal Wars: The Future of Energy and the Fate of the Planet,Richard  Martin,https://www.goodreads.com/book/show/22537549-coal-wars,Nonfiction,Other,Fantasy,Science
+Toy Story,Walt Disney Company,https://www.goodreads.com/book/show/482583.Toy_Story,Childrens,Other,Science,Art
+Tartuffe,Molière,https://www.goodreads.com/book/show/52823.Tartuffe,Plays,Psychology,Fiction,Fantasy
+The Martian,Andy Weir,https://www.goodreads.com/book/show/18401393-the-martian,Science Fiction,Psychology,Other,Humor
+Godric,Frederick Buechner,https://www.goodreads.com/book/show/76802.Godric,Fiction,Christian,Psychology,Fiction
+U.S.A.: The 42nd Parallel / 1919 / The Big Money,John Dos Passos,https://www.goodreads.com/book/show/261441.U_S_A_,Fiction,LGBT,Other,Fantasy
+"The Burning Maze (The Trials of Apollo, #3)",Rick Riordan,https://www.goodreads.com/book/show/28006096-the-burning-maze,Fantasy,Humor,Fantasy,LGBT
+The Dark,John McGahern,https://www.goodreads.com/book/show/2588622-the-dark,Other,Other,Psychology,Dark
+The Guest List,Lucy Foley,https://www.goodreads.com/book/show/51933429-the-guest-list,Mystery,Fiction,Other,Humor
+"Through a Glass, Darkly",Jostein Gaarder,https://www.goodreads.com/book/show/25405.Through_a_Glass_Darkly,Fiction,Dark,Other,Psychology
+"Flim-Flam!: Psychics, ESP, Unicorns, and Other Delusions",James Randi,https://www.goodreads.com/book/show/662277.Flim_Flam_,Nonfiction,LGBT,Science,Horror
+In Heaven as on Earth: A Vision of the Afterlife,M. Scott Peck,https://www.goodreads.com/book/show/1789979.In_Heaven_as_on_Earth,Psychology,Inspirational,Other,Psychology
+"Armageddon's Children (Genesis of Shannara, #1)",Terry Brooks,https://www.goodreads.com/book/show/15549.Armageddon_s_Children,Fantasy,Fantasy,Science Fiction,Horror
+Where I'm Calling From: New and Selected Stories,Raymond Carver,https://www.goodreads.com/book/show/11437.Where_I_m_Calling_From,Short Stories,Fantasy,Psychology,Fiction
+One Plus One,Jojo Moyes,https://www.goodreads.com/book/show/18693716-one-plus-one,Fiction,Other,Fiction,Science
+The Wheel of Fortune,Susan Howatch,https://www.goodreads.com/book/show/1046450.The_Wheel_of_Fortune,Historical Fiction,Other,Fantasy,Psychology
+Islam Between East and West,Alija Izetbegović,https://www.goodreads.com/book/show/825445.Islam_Between_East_and_West,Religion,Islam,Science,Science Fiction
+"Firewall (Kurt Wallander, #8)",Henning Mankell,https://www.goodreads.com/book/show/39798.Firewall,Mystery,Other,Fiction,Horror
+Bless This House,Norah Lofts,https://www.goodreads.com/book/show/341247.Bless_This_House,Historical Fiction,History,Fantasy,Horror
+"Sabbath: Finding Rest, Renewal, and Delight in Our Busy Lives",Wayne Muller,https://www.goodreads.com/book/show/504541.Sabbath,Spirituality,LGBT,Fantasy,Science
+The Golden Ass,Apuleius,https://www.goodreads.com/book/show/80081.The_Golden_Ass,Classics,Fantasy,Psychology,Other
+Oral History,Lee  Smith,https://www.goodreads.com/book/show/199638.Oral_History,Fiction,Other,Education,History
+The Riddle of the Sands,Erskine Childers,https://www.goodreads.com/book/show/406575.The_Riddle_of_the_Sands,Fiction,Fantasy,Fiction,Science
+The Crow,Alison Croggon,https://www.goodreads.com/book/show/393147.The_Crow,Fantasy,Other,Dark,Psychology
+Love Warrior,Glennon Doyle Melton,https://www.goodreads.com/book/show/31845516-love-warrior,Memoir,Psychology,Other,Art
+The Last Stand of the Tin Can Sailors: The Extraordinary World War II Story of the U.S. Navy's Finest Hour,James D. Hornfischer,https://www.goodreads.com/book/show/5400.The_Last_Stand_of_the_Tin_Can_Sailors,History,Fantasy,Contemporary,Science
+Jacob Have I Loved,Katherine Paterson,https://www.goodreads.com/book/show/337058.Jacob_Have_I_Loved,Young Adult,Fiction,Psychology,Other
+"The Caves of Steel (Robot, #1)",Isaac Asimov,https://www.goodreads.com/book/show/41811.The_Caves_of_Steel,Science Fiction,Other,Fiction,Art
+How to Break Up with Your Phone: The 30-Day Plan to Take Back Your Life,Catherine Price,https://www.goodreads.com/book/show/35209767-how-to-break-up-with-your-phone,Nonfiction,Health,Fiction,Other
+"Death in Holy Orders (Adam Dalgliesh, #11)",P.D. James,https://www.goodreads.com/book/show/3825.Death_in_Holy_Orders,Mystery,Horror,Mystery,Psychology
+God's Undertaker: Has Science Buried God?,John C. Lennox,https://www.goodreads.com/book/show/1648212.God_s_Undertaker,Science,Science,Fiction,Art
+The Distance Between Us (Old Town Shops #1),Kasie West,https://www.goodreads.com/book/show/15283043-the-distance-between-us,Young Adult,Fiction,Science,Business
+A Country Doctor's Notebook,Mikhail Bulgakov,https://www.goodreads.com/book/show/897363.A_Country_Doctor_s_Notebook,Classics,Fantasy,Fiction,Business
+Last Words,George Carlin,https://www.goodreads.com/book/show/6713071-last-words,Nonfiction,Other,Psychology,Fantasy
+P.S. from Paris,Marc Levy,https://www.goodreads.com/book/show/34036335-p-s-from-paris,Romance,Other,Fiction,Drama
+Little Fur Family,Margaret Wise Brown,https://www.goodreads.com/book/show/134371.Little_Fur_Family,Picture Books,Fantasy,LGBT,Science
+Fatelessness,Imre Kertész,https://www.goodreads.com/book/show/318335.Fatelessness,Fiction,Art,Other,Fiction
+Brief einer Unbekannten,Zweig S.,https://www.goodreads.com/book/show/182185.Brief_einer_Unbekannten,Classics,Psychology,Other,Fantasy
+"King of the Murgos (The Malloreon, #2)",David Eddings,https://www.goodreads.com/book/show/189811.King_of_the_Murgos,Fantasy,Fiction,Mystery,Fantasy
+"Thorn Queen (Dark Swan, #2)",Richelle Mead,https://www.goodreads.com/book/show/5996209-thorn-queen,Urban Fantasy,Fiction,Fantasy,Other
+The Firebrand,Marion Zimmer Bradley,https://www.goodreads.com/book/show/84544.The_Firebrand,Fantasy,Other,Fantasy,Fiction
+"Wild Magic (Immortals, #1)",Tamora Pierce,https://www.goodreads.com/book/show/13836.Wild_Magic,Fantasy,Fantasy,Psychology,Drama
+"Man of the Family (Little Britches, #2)",Ralph Moody,https://www.goodreads.com/book/show/1503431.Man_of_the_Family,Biography,Fantasy,Drama,Science
+بائعة الخبز,Xavier de Montepin,https://www.goodreads.com/book/show/2979885,Novels,Travel,Music,Fantasy
+Taras Bulba,Nikolai Gogol,https://www.goodreads.com/book/show/104696.Taras_Bulba,Classics,Fantasy,History,Fiction
+The Intern Blues: The Timeless Classic About the Making of a Doctor,Robert Marion,https://www.goodreads.com/book/show/194758.The_Intern_Blues,Other,Other,Psychology,Horror
+"Excalibur (The Warlord Chronicles, #3)",Bernard Cornwell,https://www.goodreads.com/book/show/68521.Excalibur,Historical Fiction,Fantasy,Other,Psychology
+Strait is the Gate,André Gide,https://www.goodreads.com/book/show/469406.Strait_is_the_Gate,Fiction,Science,Fiction,Fantasy
+The Road to Wigan Pier,George Orwell,https://www.goodreads.com/book/show/30553.The_Road_to_Wigan_Pier,Nonfiction,Psychology,Other,History
+Progress and Poverty: An Inquiry in the Cause of Industrial Depressions and of Increase of Want with Increase of Wealth... The Remedy,Henry George,https://www.goodreads.com/book/show/552175.Progress_and_Poverty,Economics,Other,Fantasy,Horror
+The Wave of the Future,Duane De Mello,https://www.goodreads.com/book/show/7825488-the-wave-of-the-future,Fiction,Other,Thriller,Fiction
+Keluarga Gerilya: Kisah Keluarga Manusia dalam Tiga Hari-Tiga Malam,Pramoedya Ananta Toer,https://www.goodreads.com/book/show/963138.Keluarga_Gerilya,Fiction,Psychology,Other,History
+Checkered Fences,Alma Hudson,https://www.goodreads.com/book/show/6019972-checkered-fences,Fiction,Fiction,Horror,Humor
+Waiting to Live,Asa Don Brown,https://www.goodreads.com/book/show/8694331-waiting-to-live,Inspirational,Psychology,Fiction,Drama
+Nom de Plume: A (Secret) History of Pseudonyms,Carmela Ciuraru,https://www.goodreads.com/book/show/8584995-nom-de-plume,Nonfiction,Drama,LGBT,Science
+"Supernova (Supernova Saga, #1)",C.L. Parker,https://www.goodreads.com/book/show/11283775-supernova,Paranormal,Fantasy,History,Fiction
+"Proof of Intent (Charley Sloan, #4)",William J. Coughlin,https://www.goodreads.com/book/show/1604585.Proof_of_Intent,Mystery,Fantasy,Psychology,Other
+The King of Children: The Life and Death of Janusz Korczak,Betty Jean Lifton,https://www.goodreads.com/book/show/790463.The_King_of_Children,Biography,Contemporary,Art,Fantasy
+War Is a Force That Gives Us Meaning,Chris Hedges,https://www.goodreads.com/book/show/27502.War_Is_a_Force_That_Gives_Us_Meaning,Nonfiction,Writing,Politics,Fiction
+Solacers,Arion Golmakani,https://www.goodreads.com/book/show/11244026-solacers,Memoir,Other,Fantasy,Science
+Chinese Intelligence Operations,Nicholas Eftimiades,https://www.goodreads.com/book/show/13095574-chinese-intelligence-operations,Nonfiction,Other,Psychology,Fiction
+"Jack the Ripper and Black Magic: Victorian Conspiracy Theories, Secret Societies and the Supernatural Mystique of the Whitechapel Murders",Spiro Dimolianis,https://www.goodreads.com/book/show/10148600-jack-the-ripper-and-black-magic,Nonfiction,Other,Dark,Fantasy
+"Avogadro Corp (Singularity, #1)",William Hertling,https://www.goodreads.com/book/show/13108226-avogadro-corp,Science Fiction,Art,Science,Fiction
+سرد الذات,سلطان بن محمد القاسمي,https://www.goodreads.com/book/show/7351060,Other,Science,Drama,Fiction
+Tom Clancy Presents: Act of Valor,Dick Couch,https://www.goodreads.com/book/show/13381425-tom-clancy-presents,Fiction,Fantasy,Drama,Other
+"Crack Hardy: From Gallipoli to Flanders to the Somme, the True Story of Three Australian Brothers at War",Stephen Dando-Collins,https://www.goodreads.com/book/show/10933913-crack-hardy,Nonfiction,Drama,Fantasy,Science
+Thy Kingdom Come: Piercing the Sacred Veil,Mia DiDio,https://www.goodreads.com/book/show/13590236-thy-kingdom-come,Spirituality,Fiction,Fantasy,Science
+Burn,Ted Dekker,https://www.goodreads.com/book/show/6605722-burn,Christian Fiction,Other,Fantasy,Fiction
+The Keepers of Truth,Michael Collins,https://www.goodreads.com/book/show/693411.The_Keepers_of_Truth,Fiction,Other,Dark,Fiction
+The Etched City,K.J. Bishop,https://www.goodreads.com/book/show/944555.The_Etched_City,Fantasy,Fantasy,Art,Drama
+"Aishiteruze Baby, Volume 1",Yōko Maki,https://www.goodreads.com/book/show/1593518.Aishiteruze_Baby_Volume_1,Manga,Fantasy,Fiction,Drama
+"Black List (Scot Harvath, #11)",Brad Thor,https://www.goodreads.com/book/show/13117308-black-list,Thriller,Fantasy,Other,Fiction
+Two Gentlemen Sharing: A Novel,William Corlett,https://www.goodreads.com/book/show/898923.Two_Gentlemen_Sharing,Fiction,Fantasy,Psychology,Fiction
+Istoria credințelor și ideilor religioase. Vol. IV: De la epoca marilor descoperiri geografice pînă în prezent,Mircea Eliade,https://www.goodreads.com/book/show/15768176-istoria-credin-elor-i-ideilor-religioase-vol-iv,History,Horror,Science,Drama
+Chocolate Lenin,Graham Diamond,https://www.goodreads.com/book/show/13456903-chocolate-lenin,Fiction,Fantasy,Psychology,Fiction
+Long Summer Day (Horseman Riding By Trilogy #1),R.F. Delderfield,https://www.goodreads.com/book/show/372858.Long_Summer_Day,Historical Fiction,Science,Fiction,Psychology
+The Canker Death,James R. Bottino,https://www.goodreads.com/book/show/12845843-the-canker-death,Science Fiction,Psychology,Fiction,Humor
+Embracing the Elephant,Lori Hart Beninger,https://www.goodreads.com/book/show/15852689-embracing-the-elephant,Historical Fiction,Other,Health,Fiction
+The Matrimony Plan,Christine  Johnson,https://www.goodreads.com/book/show/11031458-the-matrimony-plan,Other,Other,Fiction,Psychology
+My Mother's Wish: An American Christmas Carol,Jerry Camery-Hoggatt,https://www.goodreads.com/book/show/11673015-my-mother-s-wish,Other,Other,Fantasy,Fiction
+The Killing of Tupac Shakur,Cathy Scott,https://www.goodreads.com/book/show/187488.The_Killing_of_Tupac_Shakur,True Crime,Health,Other,Fiction
+"The Lady in the Mist (The Western Werewolf Legend, #1)",Catherine Wolffe,https://www.goodreads.com/book/show/16084734-the-lady-in-the-mist,Other,Other,Science,Fantasy
+A Cat's Tale,Susanna Fantich,https://www.goodreads.com/book/show/16242768-a-cat-s-tale,Fiction,Fantasy,Horror,Romance
+"Foster Fox (A 10,000 Lakes Tale)",William D. Writer,https://www.goodreads.com/book/show/14388481-foster-fox,Animals,Other,Fiction,Fantasy
+Para Kay B (o kung paano dinevastate ng pag-ibig ang 4 out of 5 sa atin),Ricky Lee,https://www.goodreads.com/book/show/6139137-para-kay-b,Romance,Fantasy,Psychology,Fiction
+ഉണ്ണിക്കുട്ടന്റെ ലോകം | Unnikuttante Lokam,Nandanar,https://www.goodreads.com/book/show/15784121-unnikuttante-lokam,Fiction,Psychology,Other,Drama
+Wake the Wicked,Christian Baloga,https://www.goodreads.com/book/show/17157183-wake-the-wicked,Horror,Fantasy,Science,Other
+"Swept (Swept Saga, #1)",Becca Lee Nyx,https://www.goodreads.com/book/show/17611929-swept,New Adult,Psychology,Mystery,Fantasy
+When Two Loves Collide: The Inspiring Story of Dr. John and Dot Mooney,William G. Borchert,https://www.goodreads.com/book/show/17357310-when-two-loves-collide,Nonfiction,Other,Fiction,Fantasy
+Nephilim Genesis of Evil,Renee Pawlish,https://www.goodreads.com/book/show/13040265-nephilim-genesis-of-evil,Horror,Fiction,Other,Dark
+Unrivaled,Siri Mitchell,https://www.goodreads.com/book/show/15726401-unrivaled,Christian Fiction,Fiction,Memoir,Mystery
+The Culture of Make Believe,Derrick Jensen,https://www.goodreads.com/book/show/60973.The_Culture_of_Make_Believe,Nonfiction,Fantasy,Fiction,Other
+"Hands on Health: Take Your Vibrant, Whole Health Back Into Your Healing Hands",Paula M. Youmell,https://www.goodreads.com/book/show/17741158-hands-on-health,Other,Health,Science,Psychology
+سر المعبد: الأسرار الخفية لجماعة الإخوان المسلمين,ثروت الخرباوي,https://www.goodreads.com/book/show/16130753,Politics,LGBT,Fiction,Horror
+"Those Pricey Thakur Girls (Those Pricey Thakur Girls, #1)",Anuja Chauhan,https://www.goodreads.com/book/show/17340720-those-pricey-thakur-girls,Romance,Fiction,Philosophy,Science
+Doğunun Limanları,Amin Maalouf,https://www.goodreads.com/book/show/3379917-do-unun-limanlar,Fiction,Other,Horror,Drama
+Win No Matter What: A Guide to Hyping Up Your Life,Nihar Suthar,https://www.goodreads.com/book/show/17989631-win-no-matter-what,Self Help,Other,Humor,Health
+When the Cherry Blossoms Fall: My Life as an English Teacher in Japan,Kim Hotzon,https://www.goodreads.com/book/show/15885072-when-the-cherry-blossoms-fall,Other,Drama,Other,Fantasy
+The Fig Orchard,Layla Fiske,https://www.goodreads.com/book/show/18193684-the-fig-orchard,Historical Fiction,Other,LGBT,Fantasy
+Jessie's Song,Eleni Papanou,https://www.goodreads.com/book/show/18300673-jessie-s-song,Other,Fiction,Other,Fantasy
+The Shadow Guardian,Callie Browning,https://www.goodreads.com/book/show/18456729-the-shadow-guardian,Fiction,Thriller,Fiction,Fantasy
+A Medical Affair,Anne McCarthy Strauss,https://www.goodreads.com/book/show/18399828-a-medical-affair,Fiction,Other,Fiction,Fantasy
+Dos velas para el diablo,Laura Gallego García,https://www.goodreads.com/book/show/3418880-dos-velas-para-el-diablo,Fantasy,History,Drama,Fantasy
+"Лабиринтът на отраженията (Лабиринтът на отраженията, #1)",Sergei Lukyanenko,https://www.goodreads.com/book/show/18216474,Science Fiction,Horror,Other,Dark
+"Wizard (Rainbow's End, #1)",Corrie Mitchell,https://www.goodreads.com/book/show/18688115-wizard,Fantasy,Fantasy,Fiction,Drama
+Tales From Little Lump - Alien Season,Jeff Folschinsky,https://www.goodreads.com/book/show/18718945-tales-from-little-lump---alien-season,Humor,Fantasy,Other,Fiction
+The Reef,Nora Roberts,https://www.goodreads.com/book/show/114143.The_Reef,Romance,LGBT,Fantasy,Other
+The Kiss,Scott E. Blumenthal,https://www.goodreads.com/book/show/19519964-the-kiss,Historical Fiction,Fantasy,Fiction,Contemporary
+The Collected Stories,Amy Hempel,https://www.goodreads.com/book/show/33299.The_Collected_Stories,Short Stories,Fiction,Contemporary,History
+Cosmicomics,Italo Calvino,https://www.goodreads.com/book/show/59780.Cosmicomics,Fiction,Science,Horror,Fantasy
+"A Game of Thrones / A Clash of Kings (A Song of Ice and Fire, #1-2)",George R.R. Martin,https://www.goodreads.com/book/show/5061675-a-game-of-thrones-a-clash-of-kings,Fantasy,Other,Horror,Fantasy
+Confessions Of A Dangerous Mind,Chuck Barris,https://www.goodreads.com/book/show/537257.Confessions_Of_A_Dangerous_Mind,Biography,Thriller,Fiction,Drama
+"The Leopard Vanguard (Leopard King Saga, #1)",T.A. Uner,https://www.goodreads.com/book/show/18383197-the-leopard-vanguard,Fantasy,Politics,Other,Psychology
+"Learning to Heal (Learning, #2)",R.D. Cole,https://www.goodreads.com/book/show/18519685-learning-to-heal,New Adult,Psychology,Drama,Fantasy
+Leftover Women: The Resurgence of Gender Inequality in China,Leta Hong Fincher,https://www.goodreads.com/book/show/19282867-leftover-women,China,Fantasy,Drama,Fiction
+Come Find Me,Travis Neighbor Ward,https://www.goodreads.com/book/show/21939203-come-find-me,Romance,Inspirational,Horror,Thriller
+Play Dirty,Sandra       Brown,https://www.goodreads.com/book/show/30403.Play_Dirty,Romance,Science Fiction,Fantasy,Humor
+Rats Saw God,Rob Thomas,https://www.goodreads.com/book/show/207889.Rats_Saw_God,Young Adult,Fantasy,Other,Fiction
